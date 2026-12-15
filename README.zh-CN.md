@@ -131,7 +131,7 @@ flowchart LR
 | [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,457 | **3** |
 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,707 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,114 | **1** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,118 | **1** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,258 | **1** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |

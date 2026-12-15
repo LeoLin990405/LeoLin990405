@@ -68,7 +68,7 @@
 <rect x="260" y="403" width="350" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(260, 403)"><rect class="bar-fill" style="animation-delay: 0.40s" width="8.00" height="14" rx="4" fill="#8B85FF"/></g>
 <text x="656" y="414" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">1</text>
-<text x="740" y="414" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">185,114★</text>
+<text x="740" y="414" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">185,118★</text>
 <text x="248" y="446" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">Claude Agent Monitor</text>
 <rect x="260" y="435" width="350" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(260, 435)"><rect class="bar-fill" style="animation-delay: 0.44s" width="8.00" height="14" rx="4" fill="#8B85FF"/></g>
