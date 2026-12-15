@@ -1,13 +1,47 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-15T14:36:03Z",
+  "updated_at": "2026-12-15T14:43:12Z",
   "updated_date": "2026-12-15",
   "total_merged": 189,
   "total_open": 25,
   "repo_count": 14,
   "lancedb_merged": 84,
   "memfw_release": "v0.8.2",
+  "monthly_merged": [
+    {
+      "month": "2026-05",
+      "count": 17
+    },
+    {
+      "month": "2026-06",
+      "count": 18
+    },
+    {
+      "month": "2026-07",
+      "count": 21
+    },
+    {
+      "month": "2026-08",
+      "count": 6
+    },
+    {
+      "month": "2026-09",
+      "count": 2
+    },
+    {
+      "month": "2026-10",
+      "count": 10
+    },
+    {
+      "month": "2026-11",
+      "count": 4
+    },
+    {
+      "month": "2026-12",
+      "count": 104
+    }
+  ],
   "featured_projects": [
     {
       "repo": "LeoLin990405/memfw",
@@ -44,7 +78,7 @@
       "repo": "lancedb/lancedb",
       "label": "lancedb",
       "merged_prs": 84,
-      "stars": 12087,
+      "stars": 12088,
       "focus_en": "Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts",
       "focus_zh": "Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复",
       "highlights": ""
@@ -116,7 +150,7 @@
       "repo": "BigPizzaV3/CodexPlusPlus",
       "label": "CodexPlusPlus",
       "merged_prs": 2,
-      "stars": 33707,
+      "stars": 33708,
       "focus_en": "Provider & CLI fixes",
       "focus_zh": "Provider 与 CLI 修复",
       "highlights": "versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360))"
@@ -134,7 +168,7 @@
       "repo": "stablyai/orca",
       "label": "orca",
       "merged_prs": 1,
-      "stars": 185118,
+      "stars": 185129,
       "focus_en": "Agent IDE fix",
       "focus_zh": "Agent IDE 修复",
       "highlights": ""

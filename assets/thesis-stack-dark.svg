@@ -1,29 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="398" viewBox="0 0 720 398" role="img">
-<title>From personal memory down to hardware</title>
-<rect width="720" height="398" fill="#0d1117"/>
-<text x="24" y="28" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="16" font-weight="600">From personal memory down to hardware</text>
-<rect x="24" y="52" width="672" height="64" rx="12" fill="#161b22" stroke="#30363d"/>
-<rect x="40" y="72" width="4" height="24" rx="2" fill="#8B85FF"/>
-<text x="56" y="79" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="16" font-weight="600">Personal memory &amp; data</text>
-<text x="56" y="99" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13">local-first · a person approves the write</text>
-<text x="678" y="90" fill="#8B85FF" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">01</text>
-<polyline points="355.0,124 360.0,130 365.0,124" fill="none" stroke="#8B85FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="24" y="142" width="672" height="64" rx="12" fill="#161b22" stroke="#30363d"/>
-<rect x="40" y="162" width="4" height="24" rx="2" fill="#8B85FF"/>
-<text x="56" y="169" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="16" font-weight="600">Perception &amp; judgment</text>
-<text x="56" y="189" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13">the model proposes · a person releases</text>
-<text x="678" y="180" fill="#8B85FF" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">02</text>
-<polyline points="355.0,214 360.0,220 365.0,214" fill="none" stroke="#8B85FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="24" y="232" width="672" height="64" rx="12" fill="#161b22" stroke="#30363d"/>
-<rect x="40" y="252" width="4" height="24" rx="2" fill="#8B85FF"/>
-<text x="56" y="259" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="16" font-weight="600">Agent infra</text>
-<text x="56" y="279" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13">console · k3s · model farm</text>
-<text x="678" y="270" fill="#8B85FF" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">03</text>
-<polyline points="355.0,304 360.0,310 365.0,304" fill="none" stroke="#8B85FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="24" y="322" width="672" height="64" rx="12" fill="#161b22" stroke="#30363d"/>
-<rect x="40" y="342" width="4" height="24" rx="2" fill="#8B85FF"/>
-<text x="56" y="349" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="16" font-weight="600">Hardware</text>
-<text x="56" y="369" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13">on-device models · lab · boards</text>
-<text x="678" y="360" fill="#8B85FF" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">04</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img">
+<title>4-Layer Stack: From Personal Memory to Edge Hardware — Control order: human &gt; mechanism &gt; model · synced 2026-12-15</title>
+<defs>
+  <linearGradient id="spineGrad" x1="0" y1="88" x2="0" y2="388" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#10B981"/><stop offset="35%" stop-color="#6366F1"/>
+    <stop offset="70%" stop-color="#F97316"/><stop offset="100%" stop-color="#0EA5E9"/>
+  </linearGradient>
+</defs>
+<rect width="840" height="430" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="34" fill="#f1f5f9" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700">4-Layer Stack: From Personal Memory to Edge Hardware</text>
+<text x="28" y="56" fill="#94a3b8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Control order: human &gt; mechanism &gt; model · synced 2026-12-15</text>
+<line x1="28" y1="68" x2="812" y2="68" stroke="#21262d" stroke-width="1"/>
+<line x1="48" y1="98" x2="48" y2="390" stroke="url(#spineGrad)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="48" cy="116" r="14" fill="#0d1117" stroke="#10B981" stroke-width="2"/>
+<text x="48" y="120" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">01</text>
+<rect x="78" y="82" width="734" height="68" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="79" y="96" width="4" height="40" rx="2" fill="#10B981"/>
+<text x="98" y="110" fill="#f1f5f9" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="15.5" font-weight="700">Personal Memory &amp; Data</text>
+<text x="98" y="132" fill="#94a3b8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">local-first · verbatim Markdown + hash-linked log · human write gate</text>
+<rect x="546" y="102" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="607" y="120" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">memfw v0.8.2</text>
+<rect x="676" y="102" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="737" y="120" text-anchor="middle" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">MCP · 14 CLIs</text>
+<polyline points="442,154 446,159 450,154" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="202" r="14" fill="#0d1117" stroke="#6366F1" stroke-width="2"/>
+<text x="48" y="206" text-anchor="middle" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">02</text>
+<rect x="78" y="168" width="734" height="68" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="79" y="182" width="4" height="40" rx="2" fill="#6366F1"/>
+<text x="98" y="196" fill="#f1f5f9" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="15.5" font-weight="700">Verification &amp; Control Plane</text>
+<text x="98" y="218" fill="#94a3b8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">model proposes · hard gate blocks irreversible writes · bounded repair</text>
+<rect x="546" y="188" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="607" y="206" text-anchor="middle" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Safety #1</text>
+<rect x="676" y="188" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="737" y="206" text-anchor="middle" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">FuguNano</text>
+<polyline points="442,240 446,245 450,240" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="288" r="14" fill="#0d1117" stroke="#F97316" stroke-width="2"/>
+<text x="48" y="292" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">03</text>
+<rect x="78" y="254" width="734" height="68" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="79" y="268" width="4" height="40" rx="2" fill="#F97316"/>
+<text x="98" y="282" fill="#f1f5f9" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="15.5" font-weight="700">Data &amp; Upstream Open Source</text>
+<text x="98" y="304" fill="#94a3b8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Rust/Python vector search · agent CLI adapters · k3s orchestration</text>
+<rect x="546" y="274" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="607" y="292" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">LanceDB 84 PRs</text>
+<rect x="676" y="274" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="737" y="292" text-anchor="middle" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">189 OSS PRs</text>
+<polyline points="442,326 446,331 450,326" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="374" r="14" fill="#0d1117" stroke="#0EA5E9" stroke-width="2"/>
+<text x="48" y="378" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">04</text>
+<rect x="78" y="340" width="734" height="68" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="79" y="354" width="4" height="40" rx="2" fill="#0EA5E9"/>
+<text x="98" y="368" fill="#f1f5f9" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="15.5" font-weight="700">On-Device Inference &amp; Edge Lab</text>
+<text x="98" y="390" fill="#94a3b8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Apple MLX / whisper.cpp · Tailscale multi-GPU + k3s · voice hardware</text>
+<rect x="546" y="360" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="607" y="378" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">MLX · whisper.cpp</text>
+<rect x="676" y="360" width="122" height="28" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="737" y="378" text-anchor="middle" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">JL-chip Voice</text>
 </svg>

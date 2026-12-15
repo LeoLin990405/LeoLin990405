@@ -1,100 +1,163 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="Leo Lin banner: personal memory and personal data for AI agents" width="100%">
+<img src="docs/assets/banner.svg" alt="Leo Lin — Traceable memory, verification control planes and edge AI infra" width="100%">
 
-# Leo Lin · 林中玥
+<br/>
 
-**Personal memory and personal data for AI agents, plus the verification and infra layers they run on.**
+[**简体中文**](README.zh-CN.md) · **English** &nbsp;|&nbsp;
+[**Portfolio**](https://leolin990405.github.io/blog/portfolio) ·
+[**Blog**](https://leolin990405.github.io/blog/) ·
+[**LinkedIn**](https://www.linkedin.com/in/zhongyue-leo-lin) ·
+[**Email**](mailto:zhongyuelin990405@gmail.com) ·
+[**Upstream PRs**](docs/upstream-contributions.md)
 
-Local-first memory & MCP · human-approved writes before model proposals · verifier-aware orchestration · on-device inference & k3s home lab
-
-[![Remote](https://img.shields.io/badge/Open_to-Global_%2F_APAC_Remote_%C2%B7_UTC%2B8-10B981?style=flat-square)](#)
-
-[**简体中文**](README.zh-CN.md) · **English**
-
-<a href="https://github.com/LeoLin990405"><img src="https://img.shields.io/badge/GitHub-LeoLin990405-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://leolin990405.github.io/blog/portfolio"><img src="https://img.shields.io/badge/Portfolio-leolin990405.github.io-0D9488?style=flat-square" alt="Portfolio"></a>
-<a href="https://leolin990405.github.io/blog/"><img src="https://img.shields.io/badge/Blog-leolin990405.github.io-6C63FF?style=flat-square" alt="Blog"></a>
-<a href="https://www.linkedin.com/in/zhongyue-leo-lin"><img src="https://img.shields.io/badge/LinkedIn-Zhongyue_Leo_Lin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <!-- AUTO:BADGES:START -->
-<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/upstream_PRs-189_merged-0EA5E9?style=flat-square&logo=github" alt="189 merged upstream pull requests across 14 external repos"></a>
-<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-84_merged_PRs-F97316?style=flat-square" alt="84 merged PRs in LanceDB"></a>
-<a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.2-6C63FF?style=flat-square" alt="memfw latest release v0.8.2"></a>
+<a href="#-work-with-me"><img src="https://img.shields.io/badge/Open_to-Global_%2F_APAC_Remote_%C2%B7_UTC%2B8-10B981?style=flat-square" alt="Open to Global / APAC Remote · UTC+8"></a>
+<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-189_merged-0EA5E9?style=flat-square&logo=github" alt="189 merged upstream pull requests across 14 external repos"></a>
+<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-84_merged-F97316?style=flat-square" alt="84 merged PRs in LanceDB"></a>
+<a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.2-6366F1?style=flat-square" alt="memfw latest release v0.8.2"></a>
 <!-- AUTO:BADGES:END -->
 
 </div>
 
-> [!NOTE]
-> **Current state.** This repository is the profile README: the banner in
-> [`docs/assets/`](docs/assets), the stack and auto-generated upstream graphics in [`assets/`](assets),
-> live metrics & update scripts under [`data/`](data) and [`scripts/`](scripts), three workflow
-> files under [`.github/workflows/`](.github/workflows), and this document. The projects described
-> below live in their own repositories; work that is not public is described without a link.
+## ✨ Thesis & Operating Principles
 
-## ✨ About
+I build **local-first personal memory**, **verification control planes**, and the **storage/CLI infrastructure** AI agents run on — grounded by one invariant: **human > mechanism > model**.
 
-One line of work: personal memory and personal data for agents, the perception and judgment on top
-of it, the agent infrastructure underneath, and the hardware it reaches. The control order is
-**human > mechanism > model**.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-- **A write is applied by a person.** A model may propose a change; applying it stays a human step.
-- **Forgetting is a mechanism, not a model call.** Fixed rules choose what is evicted, and each row
-  carries the reason it was chosen.
-- **An inference is not the user's voice.** What a model guessed is capped below the bar that would
-  let it reach a live turn as the user's own statement.
-- **Negative results stay in the record.** Measurements are dated and rerunnable; a result that did
-  not clear its bar is reported as such.
+**01 · Human-Approved Writes**
+Models may propose changes, summarize, or extract candidates — committing durable state stays a deliberate human step behind an explicit approval gate with undo.
 
-## 🧭 The line
+</td>
+<td width="50%" valign="top">
 
-Collection, then structuring and judgment, then the memory layer, then the device. The dates are
-the periods each stage covered.
+**02 · Deterministic Forgetting**
+Retention and eviction are governed by inspectable rules (`fifo`, `lru`, `decay`, `salience`, `consolidate_then_forget`), not black-box model calls. Every evicted row records why.
 
-```mermaid
-flowchart LR
-    A["China Resources Land<br/>Collection<br/>2024.01–2025.02"] --> B["Xiaotie Tech<br/>Structure & Judgment<br/>2025.03–2026.03"]
-    B --> C["BicaMind<br/>Memory & Device<br/>2026.05–2026.11"]
-    C --> D["memfw<br/>Traceable Memory & MCP<br/>2026.10–Present"]
-```
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-| Stage | Where | What |
-|---|---|---|
-| Collection | China Resources Land (Shanghai) | Daily reconciliation and paper receipts enter a pipeline a person can rerun (`45 min -> 2-3 min`, recovered ~RMB 700k–800k via anomaly alerts) |
-| Structure & judgment | Xiaotie Tech (Shenzhen) | Scattered store data into Apache Doris; 300k records/week Python scraping; dual-layer Text-to-SQL pilot |
-| Memory & device | BicaMind (Shenzhen) | End-to-cloud OpenTars voice agent & traceable structured memory (onboarding 10 → 5 questions) + JL-chip AI voice hardware |
-| Memory & MCP | memfw (`v0.8.2`, Apache-2.0) | Verbatim Markdown + hash-linked logs behind a unified 6-path human-approval gate with undo, hybrid recall, and an MCP server |
+**03 · Capped Model Inference**
+What a model guesses never enters a live turn disguised as the user's own voice — inferred beliefs stay hard-capped (`0.65`) below verified memory thresholds (`0.70` / `0.95`).
 
-Personal memory and data, then perception and judgment, then agent infra, then hardware.
+</td>
+<td width="50%" valign="top">
+
+**04 · Negative Results Stay in the Ledger**
+Benchmarks are dated and rerunnable. Null LoCoMo deltas, latency bottlenecks, and non-wins on simple tasks stay published verbatim alongside breakthroughs.
+
+</td>
+</tr>
+</table>
+
+## ⬆️ Upstream Open-Source Track Record
+
+<!-- AUTO:UPSTREAM:START -->
+Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos). Auto-synced daily via GitHub Actions: **189 merged PRs** across **14 external repositories**, plus **25 open** (`2026-12-15 UTC`).
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/thesis-stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/thesis-stack-light.svg" />
-  <img width="720" alt="Stack, top to bottom: 01 Personal memory and data, local-first, a person approves the write. 02 Perception and judgment, the model proposes, a person releases. 03 Agent infra: console, k3s, model farm. 04 Hardware: on-device models, lab, boards." src="./assets/thesis-stack-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light.svg" />
+  <img width="840" alt="Live upstream OSS contribution dashboard (189 merged across 14 repos as of 2026-12-15: lancedb 84, CodexBar 43, OpenCLI 29, claude_codex_bridge 9, Codewhale 5, ...)" src="./assets/upstream-prs-light.svg" />
 </picture>
+
+*Dashboard and tables below are auto-synced daily by [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml); raw snapshot in [`data/profile-stats.json`](data/profile-stats.json), per-PR highlights in [`docs/upstream-contributions.md`](docs/upstream-contributions.md).*
 
 </div>
 
-## 🧠 Current work
+### Core Repositories (Top 6)
 
-- **[memfw](https://github.com/LeoLin990405/memfw) (`v0.8.2`, Apache-2.0).** Local-first long-term memory framework & **MCP server** for AI agents. Preserves verbatim records in Markdown + hash-linked JSONL event logs behind a unified 6-path human-approval write gate with undo; aggregates redacted transcripts from 14 agents/CLIs into handoff packs with FTS5 / BM25 / Qdrant / QMD hybrid recall.
-- **memfw — retention & eval transparency.** Five deterministic forgetting strategies (`fifo`, `lru`, `decay`, `salience`, `consolidate_then_forget`) with explicit reason codes and protected human anchors. Local LoCoMo run (`2026-10-19`: 10 conversations, 5,882 turns, 1,986 questions, 1,000 paired bootstrap samples) and 656-memory MLX import latency bottlenecks remain reported verbatim with negative/null findings intact.
-- **ticket-conductor-safety** ([certificate](https://lnkd.in/gQfBFdxE)). Nominated **#1 ("Best in safeguarding delegated actions")** in Drawerrr's *"Prevent irreversible autonomous actions"* AI Safety Challenge—delegated agents prepare work autonomously while irreversible writes remain hard-blocked pending human sign-off.
-- **[FuguNano](https://github.com/BicaMindLabs/FuguNano) (Apache-2.0).** Training-free, verifier-aware multi-model coding control plane. Across 4 real tasks / 11 controlled arms, passed a complex task on first attempt in `911s` vs `1,924s` repaired single-model baseline (while reporting null/negative deltas on simple tasks).
-- **BicaMind (`2026.05–2026.11`).** Long-term memory for an on-device/cloud voice agent (`0.95` explicit memory recall vs `0.65` inference cap) and JL-chip AI voice ear-clip hardware co-delivery (`5` prototype rounds, `9` suppliers).
-- **[sayless](https://github.com/LeoLin990405/sayless).** Local-first dictation: record → `whisper.cpp` on device → deterministic dictionary → LLM polish → focused app paste.
+| Repository | Focus of merged contributions | ⭐ | Merged PRs |
+|---|---|---:|---:|
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,088 | **84** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,752 | **43** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,484 | **29** |
+| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,653 | **9** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,262 | **5** |
+| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,083 | **4** |
 
-## 🖥️ Hardware & AI infra
+<details>
+<summary>View all 14 external repositories (189 merged PRs)</summary>
 
-- **On-device models.** MLX, GGUF, and `whisper.cpp`.
-- **Home lab, on Tailscale.** Multi-GPU machines, Mac MLX for local inference, k3s on three Lenovo Tiny machines, an Apple Silicon node and a NAS.
-- **Dev boards.** RK3566, RK3399, RK3568, Raspberry Pi Pico 2 W (ARM and RISC-V), ESP32.
+| Repository | Focus of merged contributions | ⭐ | Merged PRs |
+|---|---|---:|---:|
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,088 | **84** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,752 | **43** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,484 | **29** |
+| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,653 | **9** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,262 | **5** |
+| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,083 | **4** |
+| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | Workflow fixes & adapters | 65 | **4** |
+| [lance-format/lance](https://github.com/lance-format/lance) | Storage format & contract edge-case fixes | 7,457 | **3** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,708 | **2** |
+| [steipete/RepoBar](https://github.com/steipete/RepoBar) | Repo menu-bar utility fixes | 2,239 | **2** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 185,129 | **1** |
+| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent monitoring fix | 1,258 | **1** |
+| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | Backup CLI fix | 249 | **1** |
+| [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon agent fix | 0 | **1** |
+| **Total (14 external repos)** | **Auto-synced `2026-12-15`** | — | **189** |
 
-## 🗂️ Projects
+</details>
+<!-- AUTO:UPSTREAM:END -->
+
+## 🧠 Flagship Systems & Benchmarks
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### [memfw](https://github.com/LeoLin990405/memfw) · Traceable Memory & MCP
+`Apache-2.0` · Local-first long-term memory & **MCP server** for AI agents.
+
+- Verbatim Markdown + hash-linked JSONL logs behind a unified **6-path human-approval write gate** with undo.
+- Aggregates redacted transcripts from **14 agent CLIs** into handoff packs with FTS5 / BM25 / Qdrant / QMD hybrid recall.
+- **Eval transparency:** LoCoMo (`2026-10-19`: 10 convs, 5,882 turns, 1,986 Qs, 1,000 paired bootstrap) & 656-memory MLX import latency bottlenecks reported verbatim with null findings intact.
+
+</td>
+<td width="50%" valign="top">
+
+### ticket-conductor-safety · [Certificate](https://lnkd.in/gQfBFdxE)
+Nominated **#1 ("Best in safeguarding delegated actions")** in Drawerrr's *"Prevent irreversible autonomous actions"* AI Safety Challenge.
+
+- Delegated coding/ops agents prepare multi-step actions, inspect state, and stage diffs autonomously.
+- Any irreversible side effect (external writes, destructive mutations, live dispatches) hits a **hard programmatic block** awaiting signed human release.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [FuguNano](https://github.com/BicaMindLabs/FuguNano) · Verifier Control Plane
+`Apache-2.0` · Training-free, verifier-aware multi-model coding orchestrator.
+
+- Routes planning, dispatch, review, and bounded repair loops explicitly by verifier feedback.
+- **Controlled eval (4 real tasks / 11 arms):** passed a complex multi-file task on **first attempt in `911s`** vs `1,924s` repaired single-model baseline, while transparently reporting null/negative deltas on simple tasks.
+
+</td>
+<td width="50%" valign="top">
+
+### [agos](https://github.com/LeoLin990405/agos) · [civagent](https://github.com/LeoLin990405/civagent) · [sayless](https://github.com/LeoLin990405/sayless)
+Honesty-first workbench, constitutional governance & private voice tools.
+
+- **`agos`**: Every dashboard figure traces directly to an on-disk ledger (`uncollected` when probes are absent).
+- **`civagent`**: Compiles 57 historical governance systems into agent checks (`VETO` / `IMPEACH` / `EDICT`).
+- **`sayless`**: Local dictation pipeline (`whisper.cpp` → deterministic dictionary → LLM polish → paste).
+
+</td>
+</tr>
+</table>
+
+### Featured Repositories (Live Stars)
 
 <!-- AUTO:PROJECTS:START -->
-| Project | ⭐ | What it is |
+| Repository | ⭐ | What it is |
 |---|---:|---|
 | **[memfw](https://github.com/LeoLin990405/memfw)** (`v0.8.2`) | 1 | Local-first AI agent long-term memory & MCP server: verbatim Markdown, hash-linked JSONL log, 6-path human write gate with undo, hybrid recall across 14 agent CLIs. |
 | **[FuguNano](https://github.com/BicaMindLabs/FuguNano)** | 28 | Training-free verifier-aware multi-model control plane: plan, dispatch, review, bounded repair, and explicit null-result reporting. |
@@ -102,7 +165,52 @@ Personal memory and data, then perception and judgment, then agent infra, then h
 | **[civagent](https://github.com/LeoLin990405/civagent)** | 41 | Multi-agent orchestration & governance experiment: 57 historical governance systems compiled into constitutional patterns (`VETO` / `IMPEACH` / `EDICT`). |
 <!-- AUTO:PROJECTS:END -->
 
-## 🧰 Tools
+## 🧭 Architecture & Career Arc
+
+From raw receipt reconciliation, to structured analytics & Text-to-SQL, to voice memory & hardware, to open-source verifiable memory & data infra:
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/thesis-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/thesis-stack-light.svg" />
+  <img width="840" alt="4-Layer Stack: 01 Personal Memory and Data, 02 Verification and Control Plane, 03 Data and Upstream Open Source, 04 On-Device Inference and Edge Lab" src="./assets/thesis-stack-light.svg" />
+</picture>
+
+</div>
+
+| Period | Stage | Organization | Impact & Artifacts |
+|---|---|---|---|
+| `2026.10–Present` | Memory, MCP & OSS | **memfw & Upstream OSS** | `memfw` local-first MCP memory + open-source Rust/Python storage & agent CLI fixes (`lancedb`, `CodexBar`, `OpenCLI`) |
+| `2026.05–2026.11` | Memory & Device | **BicaMind** (Shenzhen) | End-to-cloud OpenTars voice agent memory (`0.95` explicit vs `0.65` inferred cap; onboarding `10 -> 5` Qs) + JL-chip AI voice ear-clip hardware (`5` prototype rounds, `9` suppliers) |
+| `2025.03–2026.03` | Structure & Judgment | **Xiaotie Tech** (Shenzhen) | Unified fragmented store telemetry into Apache Doris; `300k records/week` Python pipelines; dual-layer Text-to-SQL pilot |
+| `2024.01–2025.02` | Collection | **China Resources Land** (Shanghai) | Turned daily reconciliation & paper receipts into a rerunnable pipeline (`45 min -> 2-3 min`; recovered ~RMB `700k–800k` via anomaly alerts) |
+
+## 🖥️ Edge Lab, Stack & Tooling
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Home Lab & Edge Hardware
+- **On-Device Inference:** Apple MLX, GGUF, `whisper.cpp`
+- **Tailscale Fleet:** Multi-GPU Linux workstations, Mac MLX nodes, **k3s** across 3 Lenovo Tiny hosts, NAS
+- **Dev Boards:** RK3566, RK3399, RK3568, Raspberry Pi Pico 2 W (ARM & RISC-V), ESP32
+
+</td>
+<td width="50%" valign="top">
+
+### Technical Stack
+- **Systems & Infra:** Python, Rust (upstream contributions), Go, TypeScript, Shell, SQL / Doris / LanceDB
+- **Client & Data:** Swift / SwiftUI, JavaScript, R
+- **Agent Ecosystems:** MCP, Claude Code, Codex, OpenAI API, Qdrant, SQLite FTS5, Obsidian
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary>Open-Source Skills & Utilities (7 repositories)</summary>
 
 - **[grimoire-skill](https://github.com/LeoLin990405/grimoire-skill)** — parse a PDF once, forge typed Obsidian reading notes and a reusable skill pack.
 - **[oral-interview-transcription-skill](https://github.com/LeoLin990405/oral-interview-transcription-skill)** — oral-history recordings → faithful edited transcripts with an adversarial fidelity gate.
@@ -112,74 +220,20 @@ Personal memory and data, then perception and judgment, then agent infra, then h
 - **[cn-cc](https://github.com/LeoLin990405/cn-cc)** · **[mmteam-cc](https://github.com/LeoLin990405/mmteam-cc)** — route Claude Code work to Chinese model backends; multi-model agent teams with fan-out consensus.
 - **[ScreenBar](https://github.com/LeoLin990405/ScreenBar)** — SwiftUI menu-bar app turning Macs on your tailnet into second screens.
 
-## ⬆️ Upstream contributions
+</details>
 
-<!-- AUTO:UPSTREAM:START -->
-Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos). Auto-synced daily via GitHub Actions: **189 merged PRs** across **14 external repositories**, plus **25 open** (updated `2026-12-15`).
+<details>
+<summary>Writing, Recognition & Coursework</summary>
 
-<div align="center">
+- **Awards:** **#1** Drawerrr AI Safety Challenge (`ticket-conductor-safety`, [certificate](https://lnkd.in/gQfBFdxE)) · **3rd Place Globally** at Lancaster Univ. **HackaCon 2026** FACTOR dialogue synthesis hackathon (`2026-09`)
+- **Portfolio & Blog:** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [Essays on agent memory, verification & infra](https://leolin990405.github.io/blog/)
+- **Coursework:** [udacity-masters-ai-projects](https://github.com/LeoLin990405/udacity-masters-ai-projects)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light.svg" />
-  <img width="760" alt="Live upstream merged PRs chart (189 across 14 repos as of 2026-12-15: lancedb 84, CodexBar 43, OpenCLI 29, claude_codex_bridge 9, Codewhale 5, ...)" src="./assets/upstream-prs-light.svg" />
-</picture>
+</details>
 
-*Chart and table below are auto-synced daily by [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml); raw metrics in [`data/profile-stats.json`](data/profile-stats.json).*
+## 📊 GitHub Activity
 
-</div>
-
-| Repository | Focus of merged contributions | ⭐ | Merged PRs |
-|---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,087 | **84** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,752 | **43** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,484 | **29** |
-| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,653 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,262 | **5** |
-| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,083 | **4** |
-| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | Workflow fixes & adapters | 65 | **4** |
-| [lance-format/lance](https://github.com/lance-format/lance) | Storage format & contract edge-case fixes | 7,457 | **3** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,707 | **2** |
-| [steipete/RepoBar](https://github.com/steipete/RepoBar) | Repo menu-bar utility fixes | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 185,118 | **1** |
-| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent monitoring fix | 1,258 | **1** |
-| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | Backup CLI fix | 249 | **1** |
-| [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon agent fix | 0 | **1** |
-| **Total (14 external repos)** | **Auto-synced `2026-12-15`** | — | **189** |
-<!-- AUTO:UPSTREAM:END -->
-
-Per-PR highlights and counting rules: [`docs/upstream-contributions.md`](docs/upstream-contributions.md).
-
-## 🧱 Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-
-![Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-6C63FF?style=for-the-badge&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
-
-</div>
-
-## ✍️ Writing
-
-| Where | What |
-|---|---|
-| [portfolio](https://leolin990405.github.io/blog/portfolio) | Project & systems showcase |
-| [blog](https://leolin990405.github.io/blog/) | Essays on agent memory, verification & infra |
-| [udacity-masters-ai-projects](https://github.com/LeoLin990405/udacity-masters-ai-projects) | Applied ML coursework |
-
-## 📊 GitHub stats
-
-Contribution snake updates daily onto the `output` branch; external cards below are rendered live from the public `LeoLin990405` account.
+Contribution snake updates daily onto the `output` branch; external cards below render live from the public `LeoLin990405` account.
 
 <div align="center">
 
@@ -202,26 +256,25 @@ Contribution snake updates daily onto the `output` branch; external cards below 
 
 </div>
 
-## 🗓️ Recently
+## 🤝 Work With Me
 
-- **2026-12** — Released [`memfw v0.8.2`](https://github.com/LeoLin990405/memfw/releases/tag/v0.8.2); automated live upstream PR & star tracking (led by [`lancedb/lancedb`](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged)); nominated **#1** in Drawerrr AI Safety Challenge (`ticket-conductor-safety`).
-- **2026-10** — [sayless](https://github.com/LeoLin990405/sayless) is public; memfw's full LoCoMo run is recorded above, negative result included.
-- **2026-09** — **3rd Place Globally** at Lancaster Univ. **HackaCon 2026** FACTOR dialogue synthesis hackathon; [agos](https://github.com/LeoLin990405/agos) opened ([#1](https://github.com/LeoLin990405/agos/pull/1), [#2](https://github.com/LeoLin990405/agos/pull/2)).
+- **Location & Availability:** `UTC+8` (Shenzhen) — Open to **Global / APAC Async Remote** roles & collaborations (**AI Platform / Data & FinOps / DevRel / Forward Deployed AI**)
+- **Portfolio & Writing:** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [Blog](https://leolin990405.github.io/blog/)
+- **Direct:** [Email (`zhongyuelin990405@gmail.com`)](mailto:zhongyuelin990405@gmail.com) · [LinkedIn (`zhongyue-leo-lin`)](https://www.linkedin.com/in/zhongyue-leo-lin) · [GitHub (`@LeoLin990405`)](https://github.com/LeoLin990405)
 
-## 📁 Repository layout
+<details>
+<summary>Repository layout & Reuse notice</summary>
 
 | Path | Contents |
 |---|---|
 | `README.md`, `README.zh-CN.md` | English and Chinese profile pages (auto-synced sections inside `AUTO:*` markers) |
 | `data/` | Curated repo metadata (`repo-focus.json`) and auto-generated live metrics (`profile-stats.json`) |
-| `scripts/update_profile_stats.py` | Zero-dependency Python script syncing GitHub API data, animated SVGs, and Markdown |
-| `docs/` | The 1200×280 banner and the upstream-contributions deep dive |
-| `assets/` | Stack graphics and auto-generated animated upstream-PR charts (light/dark, EN/ZH) |
-| `.github/workflows/update-profile-stats.yml` | Daily live metrics, animated SVG, and README sync workflow |
+| `scripts/update_profile_stats.py` | Zero-dependency Python script syncing GitHub API data, 10 dynamic SVGs, and Markdown |
+| `docs/` | Dynamic banners (`docs/assets/banner*.svg`) and upstream-contributions deep dive |
+| `assets/` | Auto-generated stack diagrams and animated upstream-PR dashboards (light/dark, EN/ZH) |
+| `.github/workflows/update-profile-stats.yml` | Daily live metrics, dynamic SVG, and README sync workflow |
 | `.github/workflows/snake.yml` | Daily contribution snake, pushed to the `output` branch |
 | `.github/workflows/claude-review.yml` | Claude Code Review on pull requests and on `@claude` comments |
-
-## 📄 License & reuse
 
 > [!WARNING]
 > No license file is included in this repository. Nothing here is licensed for reuse; treat the text
@@ -231,12 +284,6 @@ The workflow files reference third-party actions and credentials that belong to 
 projects: `grll/claude-code-action` and `Platane/snk` with `crazy-max/ghaction-github-pages`. Their
 licences govern those actions.
 
-## 🤝 Contact
+</details>
 
-- **Location & Availability:** UTC+8 (Shenzhen) — Open to **Global / APAC Async Remote** (AI Platform / Data & FinOps / DevRel / Forward Deployed AI)
-- **GitHub:** [@LeoLin990405](https://github.com/LeoLin990405)
-- **Portfolio & Blog:** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [Blog](https://leolin990405.github.io/blog/)
-- **LinkedIn:** [Zhongyue (Leo) Lin](https://www.linkedin.com/in/zhongyue-leo-lin)
-- **Email:** [zhongyuelin990405@gmail.com](mailto:zhongyuelin990405@gmail.com)
-
-If one of the projects is useful to you, a star is always appreciated.
+If one of these projects or PRs helped you, a star is always appreciated.

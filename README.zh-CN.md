@@ -1,90 +1,163 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="Leo Lin 横幅：为 AI Agent 做个人记忆与个人数据" width="100%">
+<img src="docs/assets/banner-zh.svg" alt="林中玥 Leo Lin — 可追溯的个人记忆、验证器控制平面与端侧 AI 基础设施" width="100%">
 
-# 林中玥 · Leo Lin
+<br/>
 
-**为 AI Agent 做个人记忆与个人数据，连同它们所依赖的验证层与基础设施。**
+**简体中文** · [**English**](README.md) &nbsp;|&nbsp;
+[**作品集**](https://leolin990405.github.io/blog/portfolio) ·
+[**博客**](https://leolin990405.github.io/blog/) ·
+[**LinkedIn**](https://www.linkedin.com/in/zhongyue-leo-lin) ·
+[**邮箱**](mailto:zhongyuelin990405@gmail.com) ·
+[**上游贡献详情**](docs/upstream-contributions.md)
 
-本地优先记忆与 MCP · 人批准的写入先于模型提议 · 验证器感知编排 · 端侧推理与 k3s 家庭实验室
-
-[![Remote](https://img.shields.io/badge/Open_to-Global_%2F_APAC_Remote_%C2%B7_UTC%2B8-10B981?style=flat-square)](#)
-
-**简体中文** · [**English**](README.md)
-
-<a href="https://github.com/LeoLin990405"><img src="https://img.shields.io/badge/GitHub-LeoLin990405-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://leolin990405.github.io/blog/portfolio"><img src="https://img.shields.io/badge/Portfolio-leolin990405.github.io-0D9488?style=flat-square" alt="作品集"></a>
-<a href="https://leolin990405.github.io/blog/"><img src="https://img.shields.io/badge/Blog-leolin990405.github.io-6C63FF?style=flat-square" alt="博客"></a>
-<a href="https://www.linkedin.com/in/zhongyue-leo-lin"><img src="https://img.shields.io/badge/LinkedIn-Zhongyue_Leo_Lin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <!-- AUTO:BADGES:START -->
-<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/upstream_PRs-189_merged-0EA5E9?style=flat-square&logo=github" alt="在 14 个外部开源仓库已合并 189 个上游 PR"></a>
-<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-84_merged_PRs-F97316?style=flat-square" alt="在 LanceDB 已合并 84 个 PR"></a>
-<a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.2-6C63FF?style=flat-square" alt="memfw 最新发布 v0.8.2"></a>
+<a href="#-与我联系"><img src="https://img.shields.io/badge/Open_to-Global_%2F_APAC_Remote_%C2%B7_UTC%2B8-10B981?style=flat-square" alt="Open to Global / APAC Remote · UTC+8"></a>
+<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-189_merged-0EA5E9?style=flat-square&logo=github" alt="在 14 个外部开源仓库已合并 189 个上游 PR"></a>
+<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-84_merged-F97316?style=flat-square" alt="在 LanceDB 已合并 84 个 PR"></a>
+<a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.2-6366F1?style=flat-square" alt="memfw 最新发布 v0.8.2"></a>
 <!-- AUTO:BADGES:END -->
 
 </div>
 
-> [!NOTE]
-> **当前状态。** 本仓库是个人主页 README：[`docs/assets/`](docs/assets) 里的横幅、[`assets/`](assets) 里的栈图与自动生成的动态上游 PR 图、[`data/`](data) 与 [`scripts/`](scripts) 下的实时指标数据与同步脚本、[`.github/workflows/`](.github/workflows) 下的三个 workflow，以及这份文档。下面描述的项目都在各自的仓库里；未公开的工作只做文字说明，不给链接。
+## ✨ 核心理念与工程准则
 
-## ✨ 关于
+专注构建**本地优先个人记忆**、**验证器控制平面**与 AI Agent 运行所依赖的**数据/基础设施**。所有系统遵循同一个控制顺序：**人 > 机制 > 模型**。
 
-一条主线：为 Agent 做个人记忆与个人数据，往上是感知与判断，往下是 Agent 基础设施，再往下是它落到的硬件。控制顺序是**人 > 机制 > 模型**。
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-- **写入由人落地。** 模型可以提议变更，真正应用永远是人的一步。
-- **遗忘是机制，不是模型调用。** 淘汰由固定规则决定，每一条都带着被选中的理由。
-- **推断不是用户自己的话。** 模型猜出来的内容有置信上限，达不到当着用户说出口的那道线。
-- **负结果照实留下。** 数据都带日期且可重跑；没达标的结论就写成没达标。
+**01 · 写入由人落地**
+模型可以提出修改建议、摘要或抽取候选事实，但真正写入持久层始终是经过人工确认的一步，置于带撤销的门控之后。
 
-## 🧭 这条线
+</td>
+<td width="50%" valign="top">
 
-采集，然后是结构化与判断，然后是记忆层，最后是设备。时间是各阶段覆盖的区间。
+**02 · 遗忘是确定性机制**
+留存与淘汰由可审计的纯规则驱动（`fifo`、`lru`、`decay`、`salience`、`consolidate_then_forget`），不靠黑盒模型判断；每条淘汰都有理由码。
 
-```mermaid
-flowchart LR
-    A["华润万象生活<br/>采集<br/>2024.01–2025.02"] --> B["小铁<br/>结构化与判断<br/>2025.03–2026.03"]
-    B --> C["BicaMind<br/>记忆与设备<br/>2026.05–2026.11"]
-    C --> D["memfw<br/>可追溯记忆与 MCP<br/>2026.10–至今"]
-```
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-| 阶段 | 所在 | 做什么 |
-|---|---|---|
-| 采集 | 华润万象生活（上海） | 每日对账与纸质小票进入一条人可以重跑的流程（`45 min -> 2-3 min`，经异常告警追回约 RMB 700k–800k） |
-| 结构化与判断 | 小铁（深圳） | 分散门店数据接入 Apache Doris；Python 采集每周 300k 条记录；双层 Text-to-SQL 试点 |
-| 记忆层与设备 | BicaMind（深圳） | 端云协同 OpenTars 语音 Agent 与可追溯结构化记忆（冷启动 10 问 → 5 问）+ 杰理芯片 AI 语音硬件 |
-| 记忆与 MCP | memfw（`v0.8.2`，Apache-2.0） | 逐字 Markdown + 哈希链日志置于 6 路径统一人工审批写入门控之后，支持撤销、混合召回与 MCP server |
+**03 · 推断不冒充本人原话**
+模型猜出来的结论设有置信上限（`0.65`），严格低于显式记忆常驻门槛（`0.70` / `0.95`），避免把猜测伪装成用户的亲口陈述。
 
-个人记忆与数据，然后是感知与判断，然后是 Agent 基础设施，然后是硬件。
+</td>
+<td width="50%" valign="top">
+
+**04 · 负结果照实入账**
+评测带日期且可复跑。LoCoMo 零显著差异、本地导入耗时瓶颈、简单任务无增益等负结果与亮点结果一同公开保留。
+
+</td>
+</tr>
+</table>
+
+## ⬆️ 外部开源贡献战绩
+
+<!-- AUTO:UPSTREAM:START -->
+合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。由 GitHub Actions 每日自动同步：当前 **14 个外部仓库共 189 个已合并 PR**，另有 **25 个开放中 PR**（同步于 `2026-12-15 UTC`）。
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/thesis-stack-dark-zh.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/thesis-stack-light-zh.svg" />
-  <img width="720" alt="自上而下四层：01 个人记忆与个人数据，本地优先，人批准后才写入。02 感知与判断，模型提议，规则与人放行。03 Agent 基础设施：控制台、k3s、模型农场。04 硬件：端侧模型、实验室、开发板。" src="./assets/thesis-stack-light-zh.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark-zh.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light-zh.svg" />
+  <img width="840" alt="外部开源贡献实时仪表盘（14 个仓库共 189 个 · 更新于 2026-12-15：lancedb 84, CodexBar 43, OpenCLI 29, claude_codex_bridge 9, Codewhale 5 等）" src="./assets/upstream-prs-light-zh.svg" />
 </picture>
+
+*图表与下表由 [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml) 每日同源生成；原始数据见 [`data/profile-stats.json`](data/profile-stats.json)，逐 PR 高亮见 [`docs/upstream-contributions.md`](docs/upstream-contributions.md)。*
 
 </div>
 
-## 🧠 在做的事
+### 核心贡献仓库（Top 6）
 
-- **[memfw](https://github.com/LeoLin990405/memfw)（`v0.8.2`，Apache-2.0）。** 面向 AI Agent 的本地优先长期记忆框架与 **MCP server**。用 Markdown 保留逐字记录并配哈希链 JSONL 事件日志，统一置于带撤销的 6 路径人工审批写入门控之后；聚合来自 14 个 Agent/CLI 的脱敏对话记录形成交接包，支持 FTS5 / BM25 / Qdrant / QMD 混合召回。
-- **memfw —— 留存策略与评测透明度。** 五种确定性遗忘策略（`fifo`、`lru`、`decay`、`salience`、`consolidate_then_forget`），附带明确理由码与受保护的人工锚点。本地 LoCoMo 全量运行（`2026-10-19`：10 段对话、5,882 轮、1,986 题、1,000 次配对 bootstrap）与 656 条记忆的本地 MLX 导入耗时瓶颈均照实保留原始负结果与零差异结论。
-- **ticket-conductor-safety**（[获奖证书](https://lnkd.in/gQfBFdxE)）。在 Drawerrr *“Prevent irreversible autonomous actions”* AI Safety Challenge 中获提名 **#1（“Best in safeguarding delegated actions”）** —— 委托 Agent 可自主准备操作，不可逆写入则硬性拦截等待人工签字放行。
-- **[FuguNano](https://github.com/BicaMindLabs/FuguNano)（Apache-2.0）。** 免训练、验证器感知的多模型编码控制平面。在 4 个真实任务 / 11 个对照臂实验里，复杂任务首次尝试以 `911s` 通过（对比单模型修复基线 `1,924s`），同时照实报告简单任务上的零差异或负收益。
-- **BicaMind（`2026.05–2026.11`）。** 端云协同语音 Agent 长期记忆（显式记忆召回 `0.95` vs 推断置信上限 `0.65`）与杰理芯片 AI 语音耳夹硬件联合交付（`5` 轮打样、`9` 家供应商）。
-- **[sayless](https://github.com/LeoLin990405/sayless)。** 本地优先语音听写：录音 → 本机 `whisper.cpp` → 确定性词典替换 → LLM 润色 → 粘贴进焦点应用。
+| 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
+|---|---|---:|---:|
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,088 | **84** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,752 | **43** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,484 | **29** |
+| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,262 | **5** |
+| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,083 | **4** |
 
-## 🖥️ 硬件与 AI 基础设施
+<details>
+<summary>展开查看全部 14 个外部仓库明细（共 189 个已合并 PR）</summary>
 
-- **端侧模型。** MLX、GGUF、`whisper.cpp`。
-- **家庭实验室，Tailscale 组网。** 多 GPU 机器、Mac 上的 MLX 本地推理、三台联想 Tiny 上的 k3s、一台 Apple Silicon 节点和一台 NAS。
-- **开发板。** RK3566、RK3399、RK3568、Raspberry Pi Pico 2 W（ARM 与 RISC-V）、ESP32。
+| 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
+|---|---|---:|---:|
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,088 | **84** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,752 | **43** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,484 | **29** |
+| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,262 | **5** |
+| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,083 | **4** |
+| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 65 | **4** |
+| [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,457 | **3** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,708 | **2** |
+| [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,239 | **2** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,129 | **1** |
+| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,258 | **1** |
+| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **1** |
+| [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |
+| **合计（14 个外部仓库）** | **自动同步于 `2026-12-15`** | — | **189** |
 
-## 🗂️ 项目
+</details>
+<!-- AUTO:UPSTREAM:END -->
+
+## 🧠 核心系统与基准评测
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### [memfw](https://github.com/LeoLin990405/memfw) · 可追溯记忆与 MCP
+`Apache-2.0` · 面向 AI Agent 的本地优先长期记忆框架与 **MCP server**。
+
+- 逐字 Markdown + 哈希链 JSONL 日志，统一置于带撤销的 **6 路径人工审批写入门控**之后。
+- 聚合来自 **14 个 Agent/CLI** 的脱敏会话交接包，支持 FTS5 / BM25 / Qdrant / QMD 混合召回。
+- **评测透明度：** LoCoMo 全量运行（`2026-10-19`：10 段对话、5,882 轮、1,986 题、1,000 次配对 bootstrap）与 656 条记忆本地 MLX 导入瓶颈均照实保留原始负结果。
+
+</td>
+<td width="50%" valign="top">
+
+### ticket-conductor-safety · [获奖证书](https://lnkd.in/gQfBFdxE)
+在 Drawerrr *“Prevent irreversible autonomous actions”* AI Safety Challenge 获提名 **#1（“Best in safeguarding delegated actions”）**。
+
+- 被委托的编程/运维 Agent 可自主拉取上下文、检查状态并准备变更方案。
+- 凡涉及不可逆副作用（外部写入、破坏性变更、线上执行）均触发**程序级硬拦截**，必须人工签字后才放行。
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [FuguNano](https://github.com/BicaMindLabs/FuguNano) · 验证器控制平面
+`Apache-2.0` · 免训练、验证器感知的多模型编码控制平面。
+
+- 基于校验器信号显式路由规划、分派、审查与有界修复循环。
+- **受控实验（4 个真实任务 / 11 个对照臂）：** 在复杂多文件任务上以 **`911s` 首次尝试通过**（对比单模型修复基线 `1,924s`），同时照实报告简单任务上的零收益或负差异。
+
+</td>
+<td width="50%" valign="top">
+
+### [agos](https://github.com/LeoLin990405/agos) · [civagent](https://github.com/LeoLin990405/civagent) · [sayless](https://github.com/LeoLin990405/sayless)
+诚实优先控制台、宪政多智能体实验与本机语音工具。
+
+- **`agos`**：界面上的每个数字都必须可追溯到磁盘账本（无探针即显示「未采集」）。
+- **`civagent`**：将 57 套历史治理制度编译为 Agent 制衡原语（`VETO` / `IMPEACH` / `EDICT`）。
+- **`sayless`**：本地听写流水线（本机 `whisper.cpp` → 确定性词典替换 → LLM 润色 → 粘贴）。
+
+</td>
+</tr>
+</table>
+
+### 重点自研仓库（实时 Star）
 
 <!-- AUTO:PROJECTS:START -->
-| 项目 | ⭐ | 是什么 |
+| 仓库 | ⭐ | 说明 |
 |---|---:|---|
 | **[memfw](https://github.com/LeoLin990405/memfw)** (`v0.8.2`) | 1 | 本地优先 AI Agent 长期记忆框架与 MCP server：逐字 Markdown、哈希链 JSONL 日志、带撤销的 6 路径人工写入门控、跨 14 个 Agent CLI 的混合召回。 |
 | **[FuguNano](https://github.com/BicaMindLabs/FuguNano)** | 28 | 免训练、验证器感知的多模型控制平面：规划、分派、审查、有界修复，并照实报告零结果。 |
@@ -92,7 +165,52 @@ flowchart LR
 | **[civagent](https://github.com/LeoLin990405/civagent)** | 41 | 多智能体编排与治理实验：把 57 套历史治理制度编译成宪政引擎模式（`VETO` / `IMPEACH` / `EDICT`）。 |
 <!-- AUTO:PROJECTS:END -->
 
-## 🧰 工具
+## 🧭 技术架构与履历主线
+
+从原始财务对账、门店结构化数仓与 Text-to-SQL，到语音 Agent 记忆与端侧硬件，再演进到开源可追溯记忆与向量数据库内核：
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/thesis-stack-dark-zh.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/thesis-stack-light-zh.svg" />
+  <img width="840" alt="四层系统栈：01 个人记忆与个人数据、02 验证与控制平面、03 数据引擎与上游开源、04 端侧推理与硬件实验室" src="./assets/thesis-stack-light-zh.svg" />
+</picture>
+
+</div>
+
+| 时间 | 阶段 | 机构 | 核心交付与可量化产出 |
+|---|---|---|---|
+| `2026.10–至今` | 记忆、MCP 与开源 | **memfw 与外部开源生态** | `memfw` 本地优先 MCP 记忆框架；深入 Rust/Python 向量检索与 Agent CLI 上游内核修复（`lancedb`、`CodexBar`、`OpenCLI`） |
+| `2026.05–2026.11` | 记忆层与硬件 | **BicaMind**（深圳） | 端云协同 OpenTars 语音 Agent 长期记忆（显式召回 `0.95` vs 推断上限 `0.65`，冷启动 `10 -> 5` 问）+ 杰理芯片 AI 语音耳夹联合交付（`5` 轮打样、`9` 家供应商） |
+| `2025.03–2026.03` | 结构化与判断 | **小铁科技**（深圳） | 分散门店数据接入 Apache Doris；Python 采集每周 `300k` 条记录；双层 Text-to-SQL 试点 |
+| `2024.01–2025.02` | 采集与对账 | **华润万象生活**（上海） | 将每日对账与纸质小票改造成可重跑流水线（`45 min -> 2-3 min`，经异常告警追回约 RMB `700k–800k`） |
+
+## 🖥️ 实验室、技术栈与效率工具
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 家庭实验室与端侧硬件
+- **端侧模型推理：** Apple MLX、GGUF、`whisper.cpp`
+- **Tailscale 机群：** 多 GPU Linux 工作站、Mac MLX 推理节点、3 台联想 Tiny 上的 **k3s**、NAS
+- **嵌入式开发板：** RK3566、RK3399、RK3568、Raspberry Pi Pico 2 W（ARM & RISC-V）、ESP32
+
+</td>
+<td width="50%" valign="top">
+
+### 技术栈
+- **系统与基建：** Python、Rust（上游开源修复）、Go、TypeScript、Shell、SQL / Doris / LanceDB
+- **客户端与分析：** Swift / SwiftUI、JavaScript、R
+- **Agent 生态：** MCP、Claude Code、Codex、OpenAI API、Qdrant、SQLite FTS5、Obsidian
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary>开源技能包与个人工具（7 个仓库）</summary>
 
 - **[grimoire-skill](https://github.com/LeoLin990405/grimoire-skill)** —— 一次解析 PDF，生成落进 Obsidian 的类型化阅读笔记与可复用技能包。
 - **[oral-interview-transcription-skill](https://github.com/LeoLin990405/oral-interview-transcription-skill)** —— 口述史录音 → 忠实整理稿，带对抗式忠实度质量门。
@@ -102,74 +220,20 @@ flowchart LR
 - **[cn-cc](https://github.com/LeoLin990405/cn-cc)** · **[mmteam-cc](https://github.com/LeoLin990405/mmteam-cc)** —— 把 Claude Code 任务路由到国产模型后端；多模型 Agent 团队与扇出共识。
 - **[ScreenBar](https://github.com/LeoLin990405/ScreenBar)** —— SwiftUI 菜单栏应用，把 tailnet 里的 Mac 变成第二块屏幕。
 
-## ⬆️ 上游贡献
+</details>
 
-<!-- AUTO:UPSTREAM:START -->
-合进**外部开源仓库**的 pull request（不含个人、雇主与课程仓库）。由 GitHub Actions 每日自动同步：当前共 **14 个外部仓库 189 个已合并 PR**，另有 **25 个开放中 PR**（数据更新于 `2026-12-15`）。
+<details>
+<summary>获奖记录、文章与课程项目</summary>
 
-<div align="center">
+- **荣誉奖项：** Drawerrr AI Safety Challenge **#1** 提名（`ticket-conductor-safety`，[获奖证书](https://lnkd.in/gQfBFdxE)） · Lancaster Univ. **HackaCon 2026** FACTOR 对话合成黑客松**全球第 3 名**（`2026-09`）
+- **作品集与博客：** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [关于 Agent 记忆、验证与基础设施的随笔](https://leolin990405.github.io/blog/)
+- **课程作业：** [udacity-masters-ai-projects](https://github.com/LeoLin990405/udacity-masters-ai-projects)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark-zh.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light-zh.svg" />
-  <img width="760" alt="上游已合并 PR 实时柱状图（14 个仓库共 189 个 · 更新于 2026-12-15：lancedb 84, CodexBar 43, OpenCLI 29, claude_codex_bridge 9, Codewhale 5 等）" src="./assets/upstream-prs-light-zh.svg" />
-</picture>
+</details>
 
-*柱状图与下表均由 [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml) 自动生成，原始快照见 [`data/profile-stats.json`](data/profile-stats.json)。*
+## 📊 GitHub 实时活跃度
 
-</div>
-
-| 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
-|---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,087 | **84** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,752 | **43** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,484 | **29** |
-| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,262 | **5** |
-| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,083 | **4** |
-| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 65 | **4** |
-| [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,457 | **3** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,707 | **2** |
-| [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,118 | **1** |
-| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,258 | **1** |
-| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **1** |
-| [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |
-| **合计（14 个外部仓库）** | **自动同步于 `2026-12-15`** | — | **189** |
-<!-- AUTO:UPSTREAM:END -->
-
-逐 PR 的看点与统计口径见 [`docs/upstream-contributions.md`](docs/upstream-contributions.md)。详细文档（docs/*）当前以英文为主。
-
-## 🧱 技术栈
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-
-![Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-6C63FF?style=for-the-badge&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
-
-</div>
-
-## ✍️ 写作
-
-| 在哪 | 是什么 |
-|---|---|
-| [作品集](https://leolin990405.github.io/blog/portfolio) | 项目与系统展示 |
-| [博客](https://leolin990405.github.io/blog/) | 关于 Agent 记忆、验证与基础设施的随笔 |
-| [udacity-masters-ai-projects](https://github.com/LeoLin990405/udacity-masters-ai-projects) | 应用 ML 课程作业 |
-
-## 📊 GitHub 数据
-
-贡献贪吃蛇每日自动更新至 `output` 分支；下方统计卡片由第三方服务根据公开的 `LeoLin990405` 账号实时渲染。
+贡献贪吃蛇每日自动更新至 `output` 分支；下方卡片由第三方服务根据公开的 `LeoLin990405` 账号实时渲染。
 
 <div align="center">
 
@@ -192,38 +256,31 @@ flowchart LR
 
 </div>
 
-## 🗓️ 最近
+## 🤝 与我联系
 
-- **2026-12** —— 发布 [`memfw v0.8.2`](https://github.com/LeoLin990405/memfw/releases/tag/v0.8.2)；上线全自动上游 PR 与 Star 实时追踪（以 [`lancedb/lancedb`](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged) 为主）；在 Drawerrr AI Safety Challenge 获提名 **#1**（`ticket-conductor-safety`）。
-- **2026-10** —— [sayless](https://github.com/LeoLin990405/sayless) 公开；memfw 的全量 LoCoMo 见上，负结果一并记下。
-- **2026-09** —— 获 Lancaster Univ. **HackaCon 2026** FACTOR 对话合成黑客松**全球第 3 名**；[agos](https://github.com/LeoLin990405/agos) 公开（[#1](https://github.com/LeoLin990405/agos/pull/1)、[#2](https://github.com/LeoLin990405/agos/pull/2)）。
+- **所在地与工作方式：** `UTC+8`（深圳）—— 可接 **全球 / 亚太异步远程** 岗位与工程合作（**AI Platform / Data & FinOps / DevRel / Forward Deployed AI**）
+- **作品集与博客：** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [博客](https://leolin990405.github.io/blog/)
+- **直接联系：** [邮箱（`zhongyuelin990405@gmail.com`）](mailto:zhongyuelin990405@gmail.com) · [LinkedIn（`zhongyue-leo-lin`）](https://www.linkedin.com/in/zhongyue-leo-lin) · [GitHub（`@LeoLin990405`）](https://github.com/LeoLin990405)
 
-## 📁 仓库结构
+<details>
+<summary>仓库结构与复用说明</summary>
 
 | 路径 | 内容 |
 |---|---|
 | `README.md`、`README.zh-CN.md` | 英文与中文主页（`AUTO:*` 标记区由脚本自动同步） |
 | `data/` | 仓库摘要配置（`repo-focus.json`）与实时数据快照（`profile-stats.json`） |
-| `scripts/update_profile_stats.py` | 零依赖 Python 脚本：拉取 GitHub API 数据并渲染动态 SVG 与 Markdown |
-| `docs/` | 1200×280 横幅与上游贡献详解 |
-| `assets/` | 栈图与自动生成的动态上游 PR 图（明暗 × 中英四版本） |
-| `.github/workflows/update-profile-stats.yml` | 每日自动同步实时 PR、Star、动画 SVG 与 README 的 workflow |
+| `scripts/update_profile_stats.py` | 零依赖 Python 脚本：拉取 GitHub API 数据并渲染 10 张动态 SVG 与 Markdown |
+| `docs/` | 动态横幅（`docs/assets/banner*.svg`）与上游贡献详解 |
+| `assets/` | 自动生成的四层架构图与动态上游 PR 仪表盘（明暗 × 中英） |
+| `.github/workflows/update-profile-stats.yml` | 每日自动同步实时 PR、Star、10 张动态 SVG 与 README 的 workflow |
 | `.github/workflows/snake.yml` | 每日贡献蛇，产物推到 `output` 分支 |
 | `.github/workflows/claude-review.yml` | 在 PR 与 `@claude` 评论上跑 Claude Code Review |
-
-## 📄 许可证与复用
 
 > [!WARNING]
 > 本仓库不包含许可证文件。此处内容未授予任何复用许可：文字与图形按「保留所有权利」对待，转载或复用前请先询问。
 
 workflow 文件引用的第三方 action 与凭据归属各自项目：`grll/claude-code-action`，以及 `Platane/snk` 与 `crazy-max/ghaction-github-pages`。它们的行为受各自许可证约束。
 
-## 🤝 联系
+</details>
 
-- **所在地与工作方式：** UTC+8（深圳）—— 可接 **全球 / 亚太异步远程**（AI Platform / Data & FinOps / DevRel / Forward Deployed AI）
-- **GitHub：** [@LeoLin990405](https://github.com/LeoLin990405)
-- **作品集与博客：** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [博客](https://leolin990405.github.io/blog/)
-- **LinkedIn：** [Zhongyue (Leo) Lin](https://www.linkedin.com/in/zhongyue-leo-lin)
-- **邮箱：** [zhongyuelin990405@gmail.com](mailto:zhongyuelin990405@gmail.com)
-
-如果哪个项目帮到了你，欢迎点个 star。
+如果哪个项目或 PR 帮到了你，欢迎点个 star。
