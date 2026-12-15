@@ -12,7 +12,6 @@
 [**上游贡献详情**](docs/upstream-contributions.md)
 
 <!-- AUTO:BADGES:START -->
-<a href="#-与我联系"><img src="https://img.shields.io/badge/Open_to-Global_%2F_APAC_Remote_%C2%B7_UTC%2B8-10B981?style=flat-square" alt="Open to Global / APAC Remote · UTC+8"></a>
 <a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-189_merged-0EA5E9?style=flat-square&logo=github" alt="在 14 个外部开源仓库已合并 189 个上游 PR"></a>
 <a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-84_merged-F97316?style=flat-square" alt="在 LanceDB 已合并 84 个 PR"></a>
 <a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.2-6366F1?style=flat-square" alt="memfw 最新发布 v0.8.2"></a>
@@ -98,7 +97,7 @@
 | [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,457 | **3** |
 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,709 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,161 | **1** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,171 | **1** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,258 | **1** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |
@@ -256,9 +255,10 @@
 
 </div>
 
-## 🤝 与我联系
+## 🤝 联系
 
-- **所在地与工作方式：** `UTC+8`（深圳）—— 可接 **全球 / 亚太异步远程** 岗位与工程合作（**Technical AI PM / Founding Product Builder / Forward-Deployed Product / DX & Data+AI**）
+欢迎就 Agent 记忆、验证机制、开发者体验或有趣的项目交流合作。
+
 - **作品集与博客：** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [博客](https://leolin990405.github.io/blog/)
 - **直接联系：** [邮箱（`zhongyuelin990405@gmail.com`）](mailto:zhongyuelin990405@gmail.com) · [LinkedIn（`zhongyue-leo-lin`）](https://www.linkedin.com/in/zhongyue-leo-lin) · [GitHub（`@LeoLin990405`）](https://github.com/LeoLin990405)
 

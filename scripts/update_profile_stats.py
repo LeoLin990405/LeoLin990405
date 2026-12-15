@@ -329,8 +329,8 @@ def render_banner_svg(stats: dict[str, Any], *, lang: str) -> str:
 
     if lang == "zh":
         aria = f"林中玥 Leo Lin — AI 与数据产品构建者（PM + DA）：直达生产源码 · {total} 个上游 PR 合并"
-        avail = "开放全球 / 亚太远程合作 · UTC+8"
-        avail_w = 274
+        avail = "本地优先 AGENT 记忆与系统 · UTC+8"
+        avail_w = 290
         title_main = "林中玥"
         title_sub = "· Leo Lin"
         tagline = "AI 与数据产品构建者 — PM 边界感 · DA 数据严谨度 · 直达生产源码"
@@ -351,8 +351,8 @@ def render_banner_svg(stats: dict[str, Any], *, lang: str) -> str:
         footer_sync = f"synced {date_str} UTC · GitHub Actions"
     else:
         aria = f"Leo Lin — AI & Data Product Builder (PM + DA), shipping into production code · {total} upstream PRs"
-        avail = "OPEN TO GLOBAL / APAC REMOTE · UTC+8"
-        avail_w = 326
+        avail = "LOCAL-FIRST AGENT MEMORY & SYSTEMS · UTC+8"
+        avail_w = 348
         title_main = "Leo Lin"
         title_sub = "· 林中玥"
         tagline = "AI & Data Product Builder — PM judgment, DA rigor, production code"
@@ -675,26 +675,23 @@ def render_upstream_svg(stats: dict[str, Any], *, theme: str, lang: str) -> str:
 
 
 def render_badges_block(stats: dict[str, Any], *, lang: str) -> str:
-    """Render compact single-row live profile badges."""
+    """Render compact single-row live open-source badges."""
     total = stats["total_merged"]
     repos = stats["repo_count"]
     lancedb = stats["lancedb_merged"]
     memfw_tag = urllib.parse.quote(stats["memfw_release"], safe=".")
 
     if lang == "zh":
-        remote_href = "#-与我联系"
         pr_alt = f"在 {repos} 个外部开源仓库已合并 {total} 个上游 PR"
         ldb_alt = f"在 LanceDB 已合并 {lancedb} 个 PR"
         memfw_alt = f"memfw 最新发布 {stats['memfw_release']}"
     else:
-        remote_href = "#-work-with-me"
         pr_alt = f"{total} merged upstream pull requests across {repos} external repos"
         ldb_alt = f"{lancedb} merged PRs in LanceDB"
         memfw_alt = f"memfw latest release {stats['memfw_release']}"
 
     return "\n".join(
         [
-            f'<a href="{remote_href}"><img src="https://img.shields.io/badge/Open_to-Global_%2F_APAC_Remote_%C2%B7_UTC%2B8-10B981?style=flat-square" alt="Open to Global / APAC Remote · UTC+8"></a>',
             f'<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-{total}_merged-0EA5E9?style=flat-square&logo=github" alt="{html.escape(pr_alt, quote=True)}"></a>',
             f'<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-{lancedb}_merged-F97316?style=flat-square" alt="{html.escape(ldb_alt, quote=True)}"></a>',
             f'<a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-{memfw_tag}-6366F1?style=flat-square" alt="{html.escape(memfw_alt, quote=True)}"></a>',

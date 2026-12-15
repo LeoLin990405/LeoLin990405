@@ -31,7 +31,7 @@ per-PR highlights from [`../data/repo-focus.json`](../data/repo-focus.json).
 | [lance-format/lance](https://github.com/lance-format/lance) | 7,457 | **3** | Storage format & contract edge-case fixes |
 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 33,709 | **2** | versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360)) |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | 2,239 | **2** | compact badges round to nearest ([#81](https://github.com/steipete/RepoBar/pull/81)) · opt-in release notifications ([#82](https://github.com/steipete/RepoBar/pull/82)) |
-| [stablyai/orca](https://github.com/stablyai/orca) | 185,161 | **1** | Agent IDE fix |
+| [stablyai/orca](https://github.com/stablyai/orca) | 185,171 | **1** | Agent IDE fix |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | 1,258 | **1** | non-negative subagent durations ([#171](https://github.com/hoangsonww/Claude-Code-Agent-Monitor/pull/171)) |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 249 | **1** | Backup CLI fix |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | 0 | **1** | Recon agent fix |

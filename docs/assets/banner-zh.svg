@@ -24,9 +24,9 @@
   <rect width="1200" height="300" rx="22" fill="url(#g2)"/>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="21.5" stroke="#1E293B"/>
   <path d="M0 248 C 260 202, 480 286, 790 236 S 1060 198, 1200 228" stroke="url(#accent)" stroke-opacity="0.25" stroke-width="1.5"/>
-  <rect x="56" y="34" width="274" height="28" rx="14" fill="#0F1F1C" stroke="#14532D"/>
+  <rect x="56" y="34" width="290" height="28" rx="14" fill="#0F1F1C" stroke="#14532D"/>
   <circle class="pulse-dot" cx="74" cy="48" r="4" fill="#10B981"/>
-  <text x="86" y="52.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6EE7B7">开放全球 / 亚太远程合作 · UTC+8</text>
+  <text x="86" y="52.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6EE7B7">本地优先 AGENT 记忆与系统 · UTC+8</text>
   <text x="56" y="114" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="-1">林中玥<tspan font-size="32" font-weight="500" fill="#94A3B8" dx="14">· Leo Lin</tspan></text>
   <text x="56" y="156" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="500" fill="#E2E8F0">AI 与数据产品构建者 — PM 边界感 · DA 数据严谨度 · 直达生产源码</text>
   <text x="56" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#94A3B8">人 &gt; 机制 &gt; 模型  ·  SDK 开发者体验与数据契约  ·  本地优先 MCP</text>

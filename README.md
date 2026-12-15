@@ -12,7 +12,6 @@
 [**Upstream PRs**](docs/upstream-contributions.md)
 
 <!-- AUTO:BADGES:START -->
-<a href="#-work-with-me"><img src="https://img.shields.io/badge/Open_to-Global_%2F_APAC_Remote_%C2%B7_UTC%2B8-10B981?style=flat-square" alt="Open to Global / APAC Remote · UTC+8"></a>
 <a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-189_merged-0EA5E9?style=flat-square&logo=github" alt="189 merged upstream pull requests across 14 external repos"></a>
 <a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-84_merged-F97316?style=flat-square" alt="84 merged PRs in LanceDB"></a>
 <a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.2-6366F1?style=flat-square" alt="memfw latest release v0.8.2"></a>
@@ -98,7 +97,7 @@ Merged pull requests in **external open-source repositories** (excluding persona
 | [lance-format/lance](https://github.com/lance-format/lance) | Storage format & contract edge-case fixes | 7,457 | **3** |
 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,709 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | Repo menu-bar utility fixes | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 185,161 | **1** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 185,171 | **1** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent monitoring fix | 1,258 | **1** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | Backup CLI fix | 249 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon agent fix | 0 | **1** |
@@ -256,9 +255,10 @@ Contribution snake updates daily onto the `output` branch; external cards below 
 
 </div>
 
-## 🤝 Work With Me
+## 🤝 Contact
 
-- **Location & Availability:** `UTC+8` (Shenzhen) — Open to **Global / APAC Async Remote** roles & collaborations (**Technical AI PM / Founding Product Builder / Forward-Deployed Product / DX & Data+AI**)
+Always happy to chat about agent memory, verification, developer experience, or interesting collaborations.
+
 - **Portfolio & Writing:** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [Blog](https://leolin990405.github.io/blog/)
 - **Direct:** [Email (`zhongyuelin990405@gmail.com`)](mailto:zhongyuelin990405@gmail.com) · [LinkedIn (`zhongyue-leo-lin`)](https://www.linkedin.com/in/zhongyue-leo-lin) · [GitHub (`@LeoLin990405`)](https://github.com/LeoLin990405)
 
