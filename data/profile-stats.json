@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-15T14:43:12Z",
+  "updated_at": "2026-12-15T14:43:46Z",
   "updated_date": "2026-12-15",
   "total_merged": 189,
   "total_open": 25,
@@ -168,7 +168,7 @@
       "repo": "stablyai/orca",
       "label": "orca",
       "merged_prs": 1,
-      "stars": 185129,
+      "stars": 185131,
       "focus_en": "Agent IDE fix",
       "focus_zh": "Agent IDE 修复",
       "highlights": ""
