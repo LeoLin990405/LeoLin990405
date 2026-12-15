@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-15T14:43:46Z",
+  "updated_at": "2026-12-15T14:55:26Z",
   "updated_date": "2026-12-15",
   "total_merged": 189,
-  "total_open": 25,
+  "total_open": 26,
   "repo_count": 14,
   "lancedb_merged": 84,
   "memfw_release": "v0.8.2",
@@ -87,7 +87,7 @@
       "repo": "steipete/CodexBar",
       "label": "CodexBar",
       "merged_prs": 43,
-      "stars": 23752,
+      "stars": 23751,
       "focus_en": "Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation",
       "focus_zh": "用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存",
       "highlights": "LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314))"
@@ -150,7 +150,7 @@
       "repo": "BigPizzaV3/CodexPlusPlus",
       "label": "CodexPlusPlus",
       "merged_prs": 2,
-      "stars": 33708,
+      "stars": 33709,
       "focus_en": "Provider & CLI fixes",
       "focus_zh": "Provider 与 CLI 修复",
       "highlights": "versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360))"
@@ -168,7 +168,7 @@
       "repo": "stablyai/orca",
       "label": "orca",
       "merged_prs": 1,
-      "stars": 185131,
+      "stars": 185161,
       "focus_en": "Agent IDE fix",
       "focus_zh": "Agent IDE 修复",
       "highlights": ""

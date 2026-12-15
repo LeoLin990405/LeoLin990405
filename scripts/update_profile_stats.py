@@ -328,13 +328,13 @@ def render_banner_svg(stats: dict[str, Any], *, lang: str) -> str:
     date_str = stats["updated_date"]
 
     if lang == "zh":
-        aria = f"林中玥 Leo Lin — 可追溯 AI Agent 记忆、验证控制平面与端侧基础设施 · {total} 个上游 PR 合并"
+        aria = f"林中玥 Leo Lin — AI 与数据产品构建者（PM + DA）：直达生产源码 · {total} 个上游 PR 合并"
         avail = "开放全球 / 亚太远程合作 · UTC+8"
         avail_w = 274
         title_main = "林中玥"
         title_sub = "· Leo Lin"
-        tagline = "可追溯的个人记忆、验证器控制平面与端侧 AI 基础设施"
-        subline = "控制顺序：人 > 机制 > 模型  ·  本地优先 MCP  ·  k3s + MLX 家庭实验室"
+        tagline = "AI 与数据产品构建者 — PM 边界感 · DA 数据严谨度 · 直达生产源码"
+        subline = "人 > 机制 > 模型  ·  SDK 开发者体验与数据契约  ·  本地优先 MCP"
         pills = [
             (f"{total} 外部 PR 合并", "#38BDF8", "#0EA5E9", 168),
             (f"{lancedb} LanceDB PR", "#FB923C", "#F97316", 164),
@@ -350,13 +350,13 @@ def render_banner_svg(stats: dict[str, Any], *, lang: str) -> str:
         ]
         footer_sync = f"synced {date_str} UTC · GitHub Actions"
     else:
-        aria = f"Leo Lin — Traceable memory, verification control planes and edge AI infra · {total} upstream PRs"
+        aria = f"Leo Lin — AI & Data Product Builder (PM + DA), shipping into production code · {total} upstream PRs"
         avail = "OPEN TO GLOBAL / APAC REMOTE · UTC+8"
         avail_w = 326
         title_main = "Leo Lin"
         title_sub = "· 林中玥"
-        tagline = "Traceable memory, verification control planes & edge AI infra"
-        subline = "human > mechanism > model  ·  local-first MCP  ·  k3s + MLX lab"
+        tagline = "AI & Data Product Builder — PM judgment, DA rigor, production code"
+        subline = "human > mechanism > model  ·  DX & data contracts  ·  local-first MCP"
         pills = [
             (f"{total} External PRs", "#38BDF8", "#0EA5E9", 168),
             (f"{lancedb} LanceDB PRs", "#FB923C", "#F97316", 166),
@@ -425,7 +425,7 @@ def render_banner_svg(stats: dict[str, Any], *, lang: str) -> str:
             '  <circle class="pulse-dot" cx="74" cy="48" r="4" fill="#10B981"/>',
             f'  <text x="86" y="52.5" font-family="{MONO_STACK}" font-size="11.5" font-weight="600" fill="#6EE7B7">{html.escape(avail)}</text>',
             f'  <text x="56" y="114" font-family="{FONT_STACK}" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="-1">{html.escape(title_main)}<tspan font-size="32" font-weight="500" fill="#94A3B8" dx="14">{html.escape(title_sub)}</tspan></text>',
-            f'  <text x="56" y="156" font-family="{FONT_STACK}" font-size="19" font-weight="500" fill="#E2E8F0">{html.escape(tagline)}</text>',
+            f'  <text x="56" y="156" font-family="{FONT_STACK}" font-size="18" font-weight="500" fill="#E2E8F0">{html.escape(tagline)}</text>',
             f'  <text x="56" y="186" font-family="{MONO_STACK}" font-size="13" fill="#94A3B8">{html.escape(subline)}</text>',
             "  " + "\n  ".join(pill_nodes),
             '  <g transform="translate(812 36)">',
@@ -744,6 +744,7 @@ def render_readme_upstream_block(stats: dict[str, Any], *, lang: str) -> str:
     if lang == "zh":
         intro = (
             f"合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。"
+            f"聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等）——用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。"
             f"由 GitHub Actions 每日自动同步：当前 **{n_repos} 个外部仓库共 {total} 个已合并 PR**，"
             f"另有 **{total_open} 个开放中 PR**（同步于 `{date_str} UTC`）。"
         )
@@ -760,7 +761,9 @@ def render_readme_upstream_block(stats: dict[str, Any], *, lang: str) -> str:
     else:
         intro = (
             f"Merged pull requests in **external open-source repositories** (excluding personal, "
-            f"employer, and coursework repos). Auto-synced daily via GitHub Actions: "
+            f"employer, and coursework repos) — focused on **SDK developer experience (DX), "
+            f"cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), "
+            f"closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: "
             f"**{total} merged PRs** across **{n_repos} external repositories**, plus "
             f"**{total_open} open** (`{date_str} UTC`)."
         )

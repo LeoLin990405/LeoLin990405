@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="Leo Lin — Traceable memory, verification control planes and edge AI infra" width="100%">
+<img src="docs/assets/banner.svg" alt="Leo Lin — AI & Data Product Builder (PM + DA), shipping into production code" width="100%">
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 ## ✨ Thesis & Operating Principles
 
-I build **local-first personal memory**, **verification control planes**, and the **storage/CLI infrastructure** AI agents run on — grounded by one invariant: **human > mechanism > model**.
+**AI & Data Product Builder (PM + DA background)** shipping straight into production code — focused on **local-first personal memory**, **verification control planes**, and **data/DX contracts**, grounded by one invariant: **human > mechanism > model**.
 
 <table width="100%">
 <tr>
@@ -58,7 +58,7 @@ Benchmarks are dated and rerunnable. Null LoCoMo deltas, latency bottlenecks, an
 ## ⬆️ Upstream Open-Source Track Record
 
 <!-- AUTO:UPSTREAM:START -->
-Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos). Auto-synced daily via GitHub Actions: **189 merged PRs** across **14 external repositories**, plus **25 open** (`2026-12-15 UTC`).
+Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos) — focused on **SDK developer experience (DX), cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: **189 merged PRs** across **14 external repositories**, plus **26 open** (`2026-12-15 UTC`).
 
 <div align="center">
 
@@ -77,7 +77,7 @@ Merged pull requests in **external open-source repositories** (excluding persona
 | Repository | Focus of merged contributions | ⭐ | Merged PRs |
 |---|---|---:|---:|
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,088 | **84** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,752 | **43** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,751 | **43** |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,484 | **29** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,653 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,262 | **5** |
@@ -89,16 +89,16 @@ Merged pull requests in **external open-source repositories** (excluding persona
 | Repository | Focus of merged contributions | ⭐ | Merged PRs |
 |---|---|---:|---:|
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,088 | **84** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,752 | **43** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,751 | **43** |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,484 | **29** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,653 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,262 | **5** |
 | [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,083 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | Workflow fixes & adapters | 65 | **4** |
 | [lance-format/lance](https://github.com/lance-format/lance) | Storage format & contract edge-case fixes | 7,457 | **3** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,708 | **2** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,709 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | Repo menu-bar utility fixes | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 185,131 | **1** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 185,161 | **1** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent monitoring fix | 1,258 | **1** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | Backup CLI fix | 249 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon agent fix | 0 | **1** |
@@ -258,7 +258,7 @@ Contribution snake updates daily onto the `output` branch; external cards below 
 
 ## 🤝 Work With Me
 
-- **Location & Availability:** `UTC+8` (Shenzhen) — Open to **Global / APAC Async Remote** roles & collaborations (**AI Platform / Data & FinOps / DevRel / Forward Deployed AI**)
+- **Location & Availability:** `UTC+8` (Shenzhen) — Open to **Global / APAC Async Remote** roles & collaborations (**Technical AI PM / Founding Product Builder / Forward-Deployed Product / DX & Data+AI**)
 - **Portfolio & Writing:** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [Blog](https://leolin990405.github.io/blog/)
 - **Direct:** [Email (`zhongyuelin990405@gmail.com`)](mailto:zhongyuelin990405@gmail.com) · [LinkedIn (`zhongyue-leo-lin`)](https://www.linkedin.com/in/zhongyue-leo-lin) · [GitHub (`@LeoLin990405`)](https://github.com/LeoLin990405)
 

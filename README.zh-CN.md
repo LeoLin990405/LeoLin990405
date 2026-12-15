@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/banner-zh.svg" alt="林中玥 Leo Lin — 可追溯的个人记忆、验证器控制平面与端侧 AI 基础设施" width="100%">
+<img src="docs/assets/banner-zh.svg" alt="林中玥 Leo Lin — AI 与数据产品构建者（PM + DA）：直达生产源码" width="100%">
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 ## ✨ 核心理念与工程准则
 
-专注构建**本地优先个人记忆**、**验证器控制平面**与 AI Agent 运行所依赖的**数据/基础设施**。所有系统遵循同一个控制顺序：**人 > 机制 > 模型**。
+**AI 与数据产品构建者（PM + DA 背景）**，具备直达生产源码的交付能力——专注构建**本地优先个人记忆**、**验证器控制平面**与**数据/DX 契约边界**。所有系统遵循同一个控制顺序：**人 > 机制 > 模型**。
 
 <table width="100%">
 <tr>
@@ -58,7 +58,7 @@
 ## ⬆️ 外部开源贡献战绩
 
 <!-- AUTO:UPSTREAM:START -->
-合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。由 GitHub Actions 每日自动同步：当前 **14 个外部仓库共 189 个已合并 PR**，另有 **25 个开放中 PR**（同步于 `2026-12-15 UTC`）。
+合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等）——用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。由 GitHub Actions 每日自动同步：当前 **14 个外部仓库共 189 个已合并 PR**，另有 **26 个开放中 PR**（同步于 `2026-12-15 UTC`）。
 
 <div align="center">
 
@@ -77,7 +77,7 @@
 | 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
 |---|---|---:|---:|
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,088 | **84** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,752 | **43** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,751 | **43** |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,484 | **29** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,262 | **5** |
@@ -89,16 +89,16 @@
 | 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
 |---|---|---:|---:|
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,088 | **84** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,752 | **43** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,751 | **43** |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,484 | **29** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,262 | **5** |
 | [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,083 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 65 | **4** |
 | [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,457 | **3** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,708 | **2** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,709 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,131 | **1** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,161 | **1** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,258 | **1** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |
@@ -258,7 +258,7 @@
 
 ## 🤝 与我联系
 
-- **所在地与工作方式：** `UTC+8`（深圳）—— 可接 **全球 / 亚太异步远程** 岗位与工程合作（**AI Platform / Data & FinOps / DevRel / Forward Deployed AI**）
+- **所在地与工作方式：** `UTC+8`（深圳）—— 可接 **全球 / 亚太异步远程** 岗位与工程合作（**Technical AI PM / Founding Product Builder / Forward-Deployed Product / DX & Data+AI**）
 - **作品集与博客：** [leolin990405.github.io/blog/portfolio](https://leolin990405.github.io/blog/portfolio) · [博客](https://leolin990405.github.io/blog/)
 - **直接联系：** [邮箱（`zhongyuelin990405@gmail.com`）](mailto:zhongyuelin990405@gmail.com) · [LinkedIn（`zhongyue-leo-lin`）](https://www.linkedin.com/in/zhongyue-leo-lin) · [GitHub（`@LeoLin990405`）](https://github.com/LeoLin990405)
 

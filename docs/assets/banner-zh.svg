@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="林中玥 Leo Lin — 可追溯 AI Agent 记忆、验证控制平面与端侧基础设施 · 189 个上游 PR 合并">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="林中玥 Leo Lin — AI 与数据产品构建者（PM + DA）：直达生产源码 · 189 个上游 PR 合并">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
       <stop stop-color="#090E1A"/><stop offset="1" stop-color="#111A2E"/>
@@ -28,8 +28,8 @@
   <circle class="pulse-dot" cx="74" cy="48" r="4" fill="#10B981"/>
   <text x="86" y="52.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6EE7B7">开放全球 / 亚太远程合作 · UTC+8</text>
   <text x="56" y="114" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="-1">林中玥<tspan font-size="32" font-weight="500" fill="#94A3B8" dx="14">· Leo Lin</tspan></text>
-  <text x="56" y="156" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="500" fill="#E2E8F0">可追溯的个人记忆、验证器控制平面与端侧 AI 基础设施</text>
-  <text x="56" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#94A3B8">控制顺序：人 &gt; 机制 &gt; 模型  ·  本地优先 MCP  ·  k3s + MLX 家庭实验室</text>
+  <text x="56" y="156" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="500" fill="#E2E8F0">AI 与数据产品构建者 — PM 边界感 · DA 数据严谨度 · 直达生产源码</text>
+  <text x="56" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#94A3B8">人 &gt; 机制 &gt; 模型  ·  SDK 开发者体验与数据契约  ·  本地优先 MCP</text>
   <rect x="56" y="220" width="168" height="34" rx="10" fill="#0F172A" stroke="#283548"/><rect x="57" y="228" width="3" height="18" rx="1.5" fill="#0EA5E9"/><text x="70" y="242" fill="#38BDF8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">189 外部 PR 合并</text>
   <rect x="236" y="220" width="164" height="34" rx="10" fill="#0F172A" stroke="#283548"/><rect x="237" y="228" width="3" height="18" rx="1.5" fill="#F97316"/><text x="250" y="242" fill="#FB923C" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">84 LanceDB PR</text>
   <rect x="412" y="220" width="150" height="34" rx="10" fill="#0F172A" stroke="#283548"/><rect x="413" y="228" width="3" height="18" rx="1.5" fill="#6366F1"/><text x="426" y="242" fill="#A5B4FC" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">memfw v0.8.2</text>

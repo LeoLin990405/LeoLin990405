@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Leo Lin — Traceable memory, verification control planes and edge AI infra · 189 upstream PRs">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Leo Lin — AI &amp; Data Product Builder (PM + DA), shipping into production code · 189 upstream PRs">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
       <stop stop-color="#090E1A"/><stop offset="1" stop-color="#111A2E"/>
@@ -28,8 +28,8 @@
   <circle class="pulse-dot" cx="74" cy="48" r="4" fill="#10B981"/>
   <text x="86" y="52.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6EE7B7">OPEN TO GLOBAL / APAC REMOTE · UTC+8</text>
   <text x="56" y="114" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="-1">Leo Lin<tspan font-size="32" font-weight="500" fill="#94A3B8" dx="14">· 林中玥</tspan></text>
-  <text x="56" y="156" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="500" fill="#E2E8F0">Traceable memory, verification control planes &amp; edge AI infra</text>
-  <text x="56" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#94A3B8">human &gt; mechanism &gt; model  ·  local-first MCP  ·  k3s + MLX lab</text>
+  <text x="56" y="156" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="500" fill="#E2E8F0">AI &amp; Data Product Builder — PM judgment, DA rigor, production code</text>
+  <text x="56" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#94A3B8">human &gt; mechanism &gt; model  ·  DX &amp; data contracts  ·  local-first MCP</text>
   <rect x="56" y="220" width="168" height="34" rx="10" fill="#0F172A" stroke="#283548"/><rect x="57" y="228" width="3" height="18" rx="1.5" fill="#0EA5E9"/><text x="70" y="242" fill="#38BDF8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">189 External PRs</text>
   <rect x="236" y="220" width="166" height="34" rx="10" fill="#0F172A" stroke="#283548"/><rect x="237" y="228" width="3" height="18" rx="1.5" fill="#F97316"/><text x="250" y="242" fill="#FB923C" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">84 LanceDB PRs</text>
   <rect x="414" y="220" width="150" height="34" rx="10" fill="#0F172A" stroke="#283548"/><rect x="415" y="228" width="3" height="18" rx="1.5" fill="#6366F1"/><text x="428" y="242" fill="#A5B4FC" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">memfw v0.8.2</text>
