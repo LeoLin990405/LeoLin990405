@@ -1,44 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="382" viewBox="0 0 720 382" role="img">
-<title>已合并的 Pull Request. 这 9 个仓库共 70 个 · 统计于 2026-10-20. CodexBar 22, OpenCLI 21, claude_codex_bridge 9, Codewhale 5, oracle 4, wuu 4, CodexPlusPlus 2, RepoBar 2, Claude Agent Monitor 1.</title>
-<rect width="720" height="382" fill="#0d1117"/>
-<text x="20" y="34" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="18" font-weight="600">已合并的 Pull Request</text>
-<text x="20" y="56" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13">这 9 个仓库共 70 个 · 统计于 2026-10-20</text>
-<line x1="20" y1="68" x2="700" y2="68" stroke="#30363d" stroke-width="1"/>
-<text x="230" y="94" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">CodexBar</text>
-<rect x="242" y="83" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="83" width="390.0" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="94" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">22</text>
-<text x="230" y="126" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">OpenCLI</text>
-<rect x="242" y="115" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="115" width="372.27" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="126" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">21</text>
-<text x="230" y="158" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">claude_codex_bridge</text>
-<rect x="242" y="147" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="147" width="159.55" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="158" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">9</text>
-<text x="230" y="190" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">Codewhale</text>
-<rect x="242" y="179" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="179" width="88.64" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="190" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">5</text>
-<text x="230" y="222" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">oracle</text>
-<rect x="242" y="211" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="211" width="70.91" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="222" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">4</text>
-<text x="230" y="254" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">wuu</text>
-<rect x="242" y="243" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="243" width="70.91" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="254" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">4</text>
-<text x="230" y="286" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">CodexPlusPlus</text>
-<rect x="242" y="275" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="275" width="35.45" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="286" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">2</text>
-<text x="230" y="318" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">RepoBar</text>
-<rect x="242" y="307" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="307" width="35.45" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="318" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">2</text>
-<text x="230" y="350" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">Claude Agent Monitor</text>
-<rect x="242" y="339" width="390" height="14" rx="4" fill="#21262d"/>
-<rect x="242" y="339" width="17.73" height="14" rx="4" fill="#8B85FF"/>
-<text x="700" y="350" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">1</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img">
+<title>已合并的上游 Pull Request。14 个外部仓库共 189 个 · 更新于 2026-12-15。lancedb 84, CodexBar 43, OpenCLI 29, claude_codex_bridge 9, Codewhale 5, oracle 4, wuu 4, lance 3, CodexPlusPlus 2, RepoBar 2, orca 1, Claude Agent Monitor 1, milvus-backup 1, recon-agent 1。</title>
+<style>
+  @keyframes barGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .bar-fill {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: barGrow 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  @media (prefers-reduced-motion: reduce) { .bar-fill { animation: none; } }
+</style>
+<rect width="760" height="540" fill="#0d1117"/>
+<text x="20" y="34" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="18" font-weight="600">已合并的上游 Pull Request</text>
+<text x="20" y="56" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13">14 个外部仓库共 189 个 · 更新于 2026-12-15</text>
+<line x1="20" y1="68" x2="740" y2="68" stroke="#30363d" stroke-width="1"/>
+<text x="248" y="94" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">lancedb</text>
+<rect x="260" y="83" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 83)"><rect class="bar-fill" style="animation-delay: 0.00s" width="350.00" height="14" rx="4" fill="#FB923C"/></g>
+<text x="656" y="94" fill="#fdba74" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">84</text>
+<text x="740" y="94" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">12,087★</text>
+<text x="248" y="126" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">CodexBar</text>
+<rect x="260" y="115" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 115)"><rect class="bar-fill" style="animation-delay: 0.04s" width="179.17" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="126" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">43</text>
+<text x="740" y="126" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">23,752★</text>
+<text x="248" y="158" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">OpenCLI</text>
+<rect x="260" y="147" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 147)"><rect class="bar-fill" style="animation-delay: 0.08s" width="120.83" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="158" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">29</text>
+<text x="740" y="158" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">33,484★</text>
+<text x="248" y="190" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">claude_codex_bridge</text>
+<rect x="260" y="179" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 179)"><rect class="bar-fill" style="animation-delay: 0.12s" width="37.50" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="190" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">9</text>
+<text x="740" y="190" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">3,653★</text>
+<text x="248" y="222" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">Codewhale</text>
+<rect x="260" y="211" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 211)"><rect class="bar-fill" style="animation-delay: 0.16s" width="20.83" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="222" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">5</text>
+<text x="740" y="222" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">41,262★</text>
+<text x="248" y="254" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">oracle</text>
+<rect x="260" y="243" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 243)"><rect class="bar-fill" style="animation-delay: 0.20s" width="16.67" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="254" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">4</text>
+<text x="740" y="254" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">4,083★</text>
+<text x="248" y="286" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">wuu</text>
+<rect x="260" y="275" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 275)"><rect class="bar-fill" style="animation-delay: 0.24s" width="16.67" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="286" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">4</text>
+<text x="740" y="286" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">65★</text>
+<text x="248" y="318" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">lance</text>
+<rect x="260" y="307" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 307)"><rect class="bar-fill" style="animation-delay: 0.28s" width="12.50" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="318" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">3</text>
+<text x="740" y="318" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">7,457★</text>
+<text x="248" y="350" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">CodexPlusPlus</text>
+<rect x="260" y="339" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 339)"><rect class="bar-fill" style="animation-delay: 0.32s" width="8.33" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="350" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">2</text>
+<text x="740" y="350" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">33,707★</text>
+<text x="248" y="382" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">RepoBar</text>
+<rect x="260" y="371" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 371)"><rect class="bar-fill" style="animation-delay: 0.36s" width="8.33" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="382" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">2</text>
+<text x="740" y="382" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">2,239★</text>
+<text x="248" y="414" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">orca</text>
+<rect x="260" y="403" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 403)"><rect class="bar-fill" style="animation-delay: 0.40s" width="8.00" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="414" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">1</text>
+<text x="740" y="414" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">185,114★</text>
+<text x="248" y="446" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">Claude Agent Monitor</text>
+<rect x="260" y="435" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 435)"><rect class="bar-fill" style="animation-delay: 0.44s" width="8.00" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="446" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">1</text>
+<text x="740" y="446" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">1,258★</text>
+<text x="248" y="478" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">milvus-backup</text>
+<rect x="260" y="467" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 467)"><rect class="bar-fill" style="animation-delay: 0.48s" width="8.00" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="478" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">1</text>
+<text x="740" y="478" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">249★</text>
+<text x="248" y="510" fill="#e6edf3" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" text-anchor="end">recon-agent</text>
+<rect x="260" y="499" width="350" height="14" rx="4" fill="#21262d"/>
+<g transform="translate(260, 499)"><rect class="bar-fill" style="animation-delay: 0.52s" width="8.00" height="14" rx="4" fill="#8B85FF"/></g>
+<text x="656" y="510" fill="#c4c0ff" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="end">1</text>
+<text x="740" y="510" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, Segoe UI, sans-serif" font-size="12" text-anchor="end">0★</text>
 </svg>

@@ -16,13 +16,16 @@
 <a href="https://leolin990405.github.io/blog/portfolio"><img src="https://img.shields.io/badge/Portfolio-leolin990405.github.io-0D9488?style=flat-square" alt="作品集"></a>
 <a href="https://leolin990405.github.io/blog/"><img src="https://img.shields.io/badge/Blog-leolin990405.github.io-6C63FF?style=flat-square" alt="博客"></a>
 <a href="https://www.linkedin.com/in/zhongyue-leo-lin"><img src="https://img.shields.io/badge/LinkedIn-Zhongyue_Leo_Lin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/upstream_PRs-179_merged-0EA5E9?style=flat-square&logo=github" alt="在 14 个外部开源仓库已合并 179 个上游 PR"></a>
-<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-74_merged_PRs-F97316?style=flat-square" alt="在 LanceDB 已合并 74 个 PR"></a>
+<!-- AUTO:BADGES:START -->
+<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/upstream_PRs-189_merged-0EA5E9?style=flat-square&logo=github" alt="在 14 个外部开源仓库已合并 189 个上游 PR"></a>
+<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-84_merged_PRs-F97316?style=flat-square" alt="在 LanceDB 已合并 84 个 PR"></a>
+<a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.2-6C63FF?style=flat-square" alt="memfw 最新发布 v0.8.2"></a>
+<!-- AUTO:BADGES:END -->
 
 </div>
 
 > [!NOTE]
-> **当前状态。** 本仓库是个人主页 README：[`docs/assets/`](docs/assets) 里的横幅、[`assets/`](assets) 里的栈图与上游 PR 图、[`.github/workflows/`](.github/workflows) 下的两个 workflow，以及这份文档。下面描述的项目都在各自的仓库里；未公开的工作只做文字说明，不给链接。
+> **当前状态。** 本仓库是个人主页 README：[`docs/assets/`](docs/assets) 里的横幅、[`assets/`](assets) 里的栈图与自动生成的动态上游 PR 图、[`data/`](data) 与 [`scripts/`](scripts) 下的实时指标数据与同步脚本、[`.github/workflows/`](.github/workflows) 下的三个 workflow，以及这份文档。下面描述的项目都在各自的仓库里；未公开的工作只做文字说明，不给链接。
 
 ## ✨ 关于
 
@@ -80,12 +83,14 @@ flowchart LR
 
 ## 🗂️ 项目
 
-| 项目 | 是什么 |
-|---|---|
-| **[memfw](https://github.com/LeoLin990405/memfw)**（`v0.8.2`） | 本地优先 AI Agent 长期记忆框架与 MCP server：逐字 Markdown、哈希链 JSONL 日志、带撤销的 6 路径人工写入门控、跨 14 个 Agent CLI 的混合召回。 |
-| **[FuguNano](https://github.com/BicaMindLabs/FuguNano)** | 免训练、验证器感知的多模型控制平面：规划、分派、审查、有界修复，并照实报告零结果。 |
-| **[agos](https://github.com/LeoLin990405/agos)** | 诚实优先的控制台与记忆工作台。屏幕上的每个数字都来自磁盘账本；人保留决定权，模型只提议。 |
-| **[civagent](https://github.com/LeoLin990405/civagent)** | 多智能体编排与治理实验：把 57 套历史治理制度编译成宪政引擎模式（`VETO` / `IMPEACH` / `EDICT`）。 |
+<!-- AUTO:PROJECTS:START -->
+| 项目 | ⭐ | 是什么 |
+|---|---:|---|
+| **[memfw](https://github.com/LeoLin990405/memfw)** (`v0.8.2`) | 1 | 本地优先 AI Agent 长期记忆框架与 MCP server：逐字 Markdown、哈希链 JSONL 日志、带撤销的 6 路径人工写入门控、跨 14 个 Agent CLI 的混合召回。 |
+| **[FuguNano](https://github.com/BicaMindLabs/FuguNano)** | 28 | 免训练、验证器感知的多模型控制平面：规划、分派、审查、有界修复，并照实报告零结果。 |
+| **[agos](https://github.com/LeoLin990405/agos)** | 0 | 诚实优先的控制台与记忆工作台。屏幕上的每个数字都来自磁盘账本；人保留决定权，模型只提议。 |
+| **[civagent](https://github.com/LeoLin990405/civagent)** | 41 | 多智能体编排与治理实验：把 57 套历史治理制度编译成宪政引擎模式（`VETO` / `IMPEACH` / `EDICT`）。 |
+<!-- AUTO:PROJECTS:END -->
 
 ## 🧰 工具
 
@@ -99,37 +104,39 @@ flowchart LR
 
 ## ⬆️ 上游贡献
 
-合进**外部开源仓库**的 pull request（不含个人、雇主与课程仓库）。**2026-12-15** 实测核验：以下 **14 个外部仓库共 179 个已合并 PR**。Star 数为 `2026-12-15` 从 GitHub API 实时拉取。
+<!-- AUTO:UPSTREAM:START -->
+合进**外部开源仓库**的 pull request（不含个人、雇主与课程仓库）。由 GitHub Actions 每日自动同步：当前共 **14 个外部仓库 189 个已合并 PR**，另有 **25 个开放中 PR**（数据更新于 `2026-12-15`）。
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark-zh.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light-zh.svg" />
-  <img width="720" alt="上游贡献图表（2026-10-20 快照）" src="./assets/upstream-prs-light-zh.svg" />
+  <img width="760" alt="上游已合并 PR 实时柱状图（14 个仓库共 189 个 · 更新于 2026-12-15：lancedb 84, CodexBar 43, OpenCLI 29, claude_codex_bridge 9, Codewhale 5 等）" src="./assets/upstream-prs-light-zh.svg" />
 </picture>
 
-*上方图例为 `2026-10-20` 快照；截至 `2026-12-15` 的准确实时汇总（14 个外部仓库共 179 个已合并 PR）见下表。*
+*柱状图与下表均由 [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml) 自动生成，原始快照见 [`data/profile-stats.json`](data/profile-stats.json)。*
 
 </div>
 
 | 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,086 | **74** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,087 | **84** |
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,752 | **43** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,480 | **29** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,484 | **29** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,260 | **5** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,262 | **5** |
 | [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,083 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 65 | **4** |
 | [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,457 | **3** |
 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,707 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,239 | **2** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 184,913 | **1** |
-| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **1** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 185,114 | **1** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,258 | **1** |
+| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |
-| **合计（14 个外部仓库）** | **2026-12-15 核验** | — | **179** |
+| **合计（14 个外部仓库）** | **自动同步于 `2026-12-15`** | — | **189** |
+<!-- AUTO:UPSTREAM:END -->
 
 逐 PR 的看点与统计口径见 [`docs/upstream-contributions.md`](docs/upstream-contributions.md)。详细文档（docs/*）当前以英文为主。
 
@@ -162,9 +169,15 @@ flowchart LR
 
 ## 📊 GitHub 数据
 
-下面的卡片由第三方服务根据公开的 `LeoLin990405` 账号生成；数字会自己变，本仓库不维护它们。
+贡献贪吃蛇每日自动更新至 `output` 分支；下方统计卡片由第三方服务根据公开的 `LeoLin990405` 账号实时渲染。
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeoLin990405/LeoLin990405/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeoLin990405/LeoLin990405/output/github-snake.svg" />
+  <img width="100%" alt="GitHub 贡献图贪吃蛇动画" src="https://raw.githubusercontent.com/LeoLin990405/LeoLin990405/output/github-snake.svg" />
+</picture>
 
 <a href="https://ghfind.com/u/leolin990405?ref=badge">
   <picture>
@@ -181,7 +194,7 @@ flowchart LR
 
 ## 🗓️ 最近
 
-- **2026-12** —— 发布 [`memfw v0.8.2`](https://github.com/LeoLin990405/memfw/releases/tag/v0.8.2)；在 `lancedb/lancedb` 达成 **74 个已合并 PR**（14 个外部仓库合计 **179 个已合并 PR**）；在 Drawerrr AI Safety Challenge 获提名 **#1**（`ticket-conductor-safety`）。
+- **2026-12** —— 发布 [`memfw v0.8.2`](https://github.com/LeoLin990405/memfw/releases/tag/v0.8.2)；上线全自动上游 PR 与 Star 实时追踪（以 [`lancedb/lancedb`](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged) 为主）；在 Drawerrr AI Safety Challenge 获提名 **#1**（`ticket-conductor-safety`）。
 - **2026-10** —— [sayless](https://github.com/LeoLin990405/sayless) 公开；memfw 的全量 LoCoMo 见上，负结果一并记下。
 - **2026-09** —— 获 Lancaster Univ. **HackaCon 2026** FACTOR 对话合成黑客松**全球第 3 名**；[agos](https://github.com/LeoLin990405/agos) 公开（[#1](https://github.com/LeoLin990405/agos/pull/1)、[#2](https://github.com/LeoLin990405/agos/pull/2)）。
 
@@ -189,18 +202,21 @@ flowchart LR
 
 | 路径 | 内容 |
 |---|---|
-| `README.md`、`README.zh-CN.md` | 英文与中文主页 |
+| `README.md`、`README.zh-CN.md` | 英文与中文主页（`AUTO:*` 标记区由脚本自动同步） |
+| `data/` | 仓库摘要配置（`repo-focus.json`）与实时数据快照（`profile-stats.json`） |
+| `scripts/update_profile_stats.py` | 零依赖 Python 脚本：拉取 GitHub API 数据并渲染动态 SVG 与 Markdown |
 | `docs/` | 1200×280 横幅与上游贡献详解 |
-| `assets/` | 栈图与上游 PR 图，各有明暗与中英四个版本 |
-| `.github/workflows/claude-review.yml` | 在 PR 与 `@claude` 评论上跑 Claude Code Review |
+| `assets/` | 栈图与自动生成的动态上游 PR 图（明暗 × 中英四版本） |
+| `.github/workflows/update-profile-stats.yml` | 每日自动同步实时 PR、Star、动画 SVG 与 README 的 workflow |
 | `.github/workflows/snake.yml` | 每日贡献蛇，产物推到 `output` 分支 |
+| `.github/workflows/claude-review.yml` | 在 PR 与 `@claude` 评论上跑 Claude Code Review |
 
 ## 📄 许可证与复用
 
 > [!WARNING]
 > 本仓库不包含许可证文件。此处内容未授予任何复用许可：文字与图形按「保留所有权利」对待，转载或复用前请先询问。
 
-两个 workflow 文件引用的第三方 action 与凭据归属各自项目：`grll/claude-code-action`，以及 `Platane/snk` 与 `crazy-max/ghaction-github-pages`。它们的行为受各自许可证约束。
+workflow 文件引用的第三方 action 与凭据归属各自项目：`grll/claude-code-action`，以及 `Platane/snk` 与 `crazy-max/ghaction-github-pages`。它们的行为受各自许可证约束。
 
 ## 🤝 联系
 
