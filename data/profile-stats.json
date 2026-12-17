@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-16T12:19:53Z",
-  "updated_date": "2026-12-16",
-  "total_merged": 201,
-  "total_open": 22,
+  "updated_at": "2026-12-17T07:12:16Z",
+  "updated_date": "2026-12-17",
+  "total_merged": 213,
+  "total_open": 19,
   "repo_count": 14,
-  "lancedb_merged": 92,
-  "memfw_release": "v0.8.2",
+  "lancedb_merged": 103,
+  "memfw_release": "v0.8.3",
   "monthly_merged": [
     {
       "month": "2026-05",
@@ -39,7 +39,7 @@
     },
     {
       "month": "2026-12",
-      "count": 116
+      "count": 128
     }
   ],
   "featured_projects": [
@@ -49,7 +49,7 @@
       "stars": 1,
       "desc_en": "Local-first AI agent long-term memory & MCP server: verbatim Markdown, hash-linked JSONL log, 6-path human write gate with undo, hybrid recall across 14 agent CLIs.",
       "desc_zh": "本地优先 AI Agent 长期记忆框架与 MCP server：逐字 Markdown、哈希链 JSONL 日志、带撤销的 6 路径人工写入门控、跨 14 个 Agent CLI 的混合召回。",
-      "release": "v0.8.2"
+      "release": "v0.8.3"
     },
     {
       "repo": "BicaMindLabs/FuguNano",
@@ -77,8 +77,8 @@
     {
       "repo": "lancedb/lancedb",
       "label": "lancedb",
-      "merged_prs": 92,
-      "stars": 12090,
+      "merged_prs": 103,
+      "stars": 12095,
       "focus_en": "Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts",
       "focus_zh": "Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复",
       "highlights": ""
@@ -87,7 +87,7 @@
       "repo": "steipete/CodexBar",
       "label": "CodexBar",
       "merged_prs": 43,
-      "stars": 23775,
+      "stars": 23786,
       "focus_en": "Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation",
       "focus_zh": "用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存",
       "highlights": "LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314))"
@@ -96,7 +96,7 @@
       "repo": "jackwener/OpenCLI",
       "label": "OpenCLI",
       "merged_prs": 33,
-      "stars": 33532,
+      "stars": 33559,
       "focus_en": "Platform adapters, parser field fixes, session & cooldown robustness",
       "focus_zh": "平台适配器、解析字段修复、会话与冷却时间健壮性",
       "highlights": "Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · Xiaohongshu risk-control cooldown retry ([#2207](https://github.com/jackwener/OpenCLI/pull/2207)) · X profile recovery ([#2193](https://github.com/jackwener/OpenCLI/pull/2193))"
@@ -105,7 +105,7 @@
       "repo": "SeemSeam/claude_codex_bridge",
       "label": "claude_codex_bridge",
       "merged_prs": 9,
-      "stars": 3651,
+      "stars": 3653,
       "focus_en": "Multi-backend bridging & encoding fixes",
       "focus_zh": "多后端桥接与编码修复",
       "highlights": "Qwen Code CLI provider ([#124](https://github.com/SeemSeam/claude_codex_bridge/pull/124)) · GitHub Copilot CLI provider ([#122](https://github.com/SeemSeam/claude_codex_bridge/pull/122))"
@@ -114,7 +114,7 @@
       "repo": "codewhale-hq/Codewhale",
       "label": "Codewhale",
       "merged_prs": 5,
-      "stars": 41272,
+      "stars": 41271,
       "focus_en": "Tooling & CLI integration fixes",
       "focus_zh": "工具链与 CLI 集成修复",
       "highlights": "session persists before stall recovery ([#3285](https://github.com/codewhale-hq/Codewhale/pull/3285)) · `@` completion file walk has a wall-clock budget ([#4367](https://github.com/codewhale-hq/Codewhale/pull/4367))"
@@ -123,7 +123,7 @@
       "repo": "steipete/oracle",
       "label": "oracle",
       "merged_prs": 4,
-      "stars": 4084,
+      "stars": 4083,
       "focus_en": "Agent CLI stability & integration fixes",
       "focus_zh": "Agent CLI 稳定性与集成修复",
       "highlights": "completion proof for short captures ([#293](https://github.com/steipete/oracle/pull/293)) · hidden-window prompt submission ([#302](https://github.com/steipete/oracle/pull/302))"
@@ -141,7 +141,7 @@
       "repo": "lance-format/lance",
       "label": "lance",
       "merged_prs": 3,
-      "stars": 7459,
+      "stars": 7461,
       "focus_en": "Storage format & contract edge-case fixes",
       "focus_zh": "存储格式与契约边界修复",
       "highlights": ""
@@ -150,7 +150,7 @@
       "repo": "BigPizzaV3/CodexPlusPlus",
       "label": "CodexPlusPlus",
       "merged_prs": 2,
-      "stars": 33738,
+      "stars": 33753,
       "focus_en": "Provider & CLI fixes",
       "focus_zh": "Provider 与 CLI 修复",
       "highlights": "versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360))"
@@ -165,10 +165,19 @@
       "highlights": "compact badges round to nearest ([#81](https://github.com/steipete/RepoBar/pull/81)) · opt-in release notifications ([#82](https://github.com/steipete/RepoBar/pull/82))"
     },
     {
+      "repo": "zilliztech/milvus-backup",
+      "label": "milvus-backup",
+      "merged_prs": 2,
+      "stars": 249,
+      "focus_en": "Backup CLI fix",
+      "focus_zh": "备份 CLI 修复",
+      "highlights": ""
+    },
+    {
       "repo": "stablyai/orca",
       "label": "orca",
       "merged_prs": 1,
-      "stars": 187799,
+      "stars": 189941,
       "focus_en": "Agent IDE fix",
       "focus_zh": "Agent IDE 修复",
       "highlights": ""
@@ -177,19 +186,10 @@
       "repo": "hoangsonww/Claude-Code-Agent-Monitor",
       "label": "Claude Agent Monitor",
       "merged_prs": 1,
-      "stars": 1258,
+      "stars": 1260,
       "focus_en": "Agent monitoring fix",
       "focus_zh": "Agent 监控修复",
       "highlights": "non-negative subagent durations ([#171](https://github.com/hoangsonww/Claude-Code-Agent-Monitor/pull/171))"
-    },
-    {
-      "repo": "zilliztech/milvus-backup",
-      "label": "milvus-backup",
-      "merged_prs": 1,
-      "stars": 249,
-      "focus_en": "Backup CLI fix",
-      "focus_zh": "备份 CLI 修复",
-      "highlights": ""
     },
     {
       "repo": "dingyaxuan118/recon-agent",

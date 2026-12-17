@@ -7,33 +7,33 @@ This page is auto-synced daily alongside [`../README.md`](../README.md) by
 per-PR highlights from [`../data/repo-focus.json`](../data/repo-focus.json).
 
 <!-- AUTO:DOCS_UPSTREAM:START -->
-**Updated 2026-12-16:** **201 merged** across the **14 external repositories** below, **22 currently open**. Star counts are fetched live from the GitHub API.
+**Updated 2026-12-17:** **213 merged** across the **14 external repositories** below, **19 currently open**. Star counts are fetched live from the GitHub API.
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/upstream-prs-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/upstream-prs-light.svg" />
-  <img width="840" alt="Merged pull requests updated 2026-12-16: lancedb 92, CodexBar 43, OpenCLI 33, claude_codex_bridge 9, Codewhale 5, oracle 4, ... Total 201 across 14 repositories." src="../assets/upstream-prs-light.svg" />
+  <img width="840" alt="Merged pull requests updated 2026-12-17: lancedb 103, CodexBar 43, OpenCLI 33, claude_codex_bridge 9, Codewhale 5, oracle 4, ... Total 213 across 14 repositories." src="../assets/upstream-prs-light.svg" />
 </picture>
 
 </div>
 
 | Repository | ⭐ | Merged | Highlights |
 |---|---:|---:|---|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | 12,090 | **92** | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 23,775 | **43** | LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314)) |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,532 | **33** | Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · Xiaohongshu risk-control cooldown retry ([#2207](https://github.com/jackwener/OpenCLI/pull/2207)) · X profile recovery ([#2193](https://github.com/jackwener/OpenCLI/pull/2193)) |
-| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 3,651 | **9** | Qwen Code CLI provider ([#124](https://github.com/SeemSeam/claude_codex_bridge/pull/124)) · GitHub Copilot CLI provider ([#122](https://github.com/SeemSeam/claude_codex_bridge/pull/122)) |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,272 | **5** | session persists before stall recovery ([#3285](https://github.com/codewhale-hq/Codewhale/pull/3285)) · `@` completion file walk has a wall-clock budget ([#4367](https://github.com/codewhale-hq/Codewhale/pull/4367)) |
-| [steipete/oracle](https://github.com/steipete/oracle) | 4,084 | **4** | completion proof for short captures ([#293](https://github.com/steipete/oracle/pull/293)) · hidden-window prompt submission ([#302](https://github.com/steipete/oracle/pull/302)) |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | 12,095 | **103** | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 23,786 | **43** | LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314)) |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,559 | **33** | Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · Xiaohongshu risk-control cooldown retry ([#2207](https://github.com/jackwener/OpenCLI/pull/2207)) · X profile recovery ([#2193](https://github.com/jackwener/OpenCLI/pull/2193)) |
+| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 3,653 | **9** | Qwen Code CLI provider ([#124](https://github.com/SeemSeam/claude_codex_bridge/pull/124)) · GitHub Copilot CLI provider ([#122](https://github.com/SeemSeam/claude_codex_bridge/pull/122)) |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,271 | **5** | session persists before stall recovery ([#3285](https://github.com/codewhale-hq/Codewhale/pull/3285)) · `@` completion file walk has a wall-clock budget ([#4367](https://github.com/codewhale-hq/Codewhale/pull/4367)) |
+| [steipete/oracle](https://github.com/steipete/oracle) | 4,083 | **4** | completion proof for short captures ([#293](https://github.com/steipete/oracle/pull/293)) · hidden-window prompt submission ([#302](https://github.com/steipete/oracle/pull/302)) |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 65 | **4** | background-command ownership ([#195](https://github.com/blueberrycongee/wuu/pull/195)) · stable tool prefix ([#194](https://github.com/blueberrycongee/wuu/pull/194)) |
-| [lance-format/lance](https://github.com/lance-format/lance) | 7,459 | **3** | Storage format & contract edge-case fixes |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 33,738 | **2** | versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360)) |
+| [lance-format/lance](https://github.com/lance-format/lance) | 7,461 | **3** | Storage format & contract edge-case fixes |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 33,753 | **2** | versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360)) |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | 2,240 | **2** | compact badges round to nearest ([#81](https://github.com/steipete/RepoBar/pull/81)) · opt-in release notifications ([#82](https://github.com/steipete/RepoBar/pull/82)) |
-| [stablyai/orca](https://github.com/stablyai/orca) | 187,799 | **1** | Agent IDE fix |
-| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | 1,258 | **1** | non-negative subagent durations ([#171](https://github.com/hoangsonww/Claude-Code-Agent-Monitor/pull/171)) |
-| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 249 | **1** | Backup CLI fix |
+| [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 249 | **2** | Backup CLI fix |
+| [stablyai/orca](https://github.com/stablyai/orca) | 189,941 | **1** | Agent IDE fix |
+| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | 1,260 | **1** | non-negative subagent durations ([#171](https://github.com/hoangsonww/Claude-Code-Agent-Monitor/pull/171)) |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | 0 | **1** | Recon agent fix |
 <!-- AUTO:DOCS_UPSTREAM:END -->
 
