@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-17T07:12:16Z",
-  "updated_date": "2026-12-17",
-  "total_merged": 213,
-  "total_open": 19,
+  "updated_at": "2026-12-18T06:31:36Z",
+  "updated_date": "2026-12-18",
+  "total_merged": 224,
+  "total_open": 23,
   "repo_count": 14,
-  "lancedb_merged": 103,
+  "lancedb_merged": 114,
   "memfw_release": "v0.8.3",
   "monthly_merged": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "month": "2026-12",
-      "count": 128
+      "count": 139
     }
   ],
   "featured_projects": [
@@ -77,8 +77,8 @@
     {
       "repo": "lancedb/lancedb",
       "label": "lancedb",
-      "merged_prs": 103,
-      "stars": 12095,
+      "merged_prs": 114,
+      "stars": 12100,
       "focus_en": "Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts",
       "focus_zh": "Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复",
       "highlights": ""
@@ -87,7 +87,7 @@
       "repo": "steipete/CodexBar",
       "label": "CodexBar",
       "merged_prs": 43,
-      "stars": 23786,
+      "stars": 23805,
       "focus_en": "Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation",
       "focus_zh": "用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存",
       "highlights": "LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314))"
@@ -96,7 +96,7 @@
       "repo": "jackwener/OpenCLI",
       "label": "OpenCLI",
       "merged_prs": 33,
-      "stars": 33559,
+      "stars": 33594,
       "focus_en": "Platform adapters, parser field fixes, session & cooldown robustness",
       "focus_zh": "平台适配器、解析字段修复、会话与冷却时间健壮性",
       "highlights": "Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · Xiaohongshu risk-control cooldown retry ([#2207](https://github.com/jackwener/OpenCLI/pull/2207)) · X profile recovery ([#2193](https://github.com/jackwener/OpenCLI/pull/2193))"
@@ -141,7 +141,7 @@
       "repo": "lance-format/lance",
       "label": "lance",
       "merged_prs": 3,
-      "stars": 7461,
+      "stars": 7463,
       "focus_en": "Storage format & contract edge-case fixes",
       "focus_zh": "存储格式与契约边界修复",
       "highlights": ""
@@ -150,7 +150,7 @@
       "repo": "BigPizzaV3/CodexPlusPlus",
       "label": "CodexPlusPlus",
       "merged_prs": 2,
-      "stars": 33753,
+      "stars": 33788,
       "focus_en": "Provider & CLI fixes",
       "focus_zh": "Provider 与 CLI 修复",
       "highlights": "versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360))"
@@ -177,7 +177,7 @@
       "repo": "stablyai/orca",
       "label": "orca",
       "merged_prs": 1,
-      "stars": 189941,
+      "stars": 192756,
       "focus_en": "Agent IDE fix",
       "focus_zh": "Agent IDE 修复",
       "highlights": ""
