@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-18T06:31:36Z",
-  "updated_date": "2026-12-18",
-  "total_merged": 224,
-  "total_open": 23,
+  "updated_at": "2026-12-19T06:08:31Z",
+  "updated_date": "2026-12-19",
+  "total_merged": 237,
+  "total_open": 20,
   "repo_count": 14,
-  "lancedb_merged": 114,
+  "lancedb_merged": 126,
   "memfw_release": "v0.8.3",
   "monthly_merged": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "month": "2026-12",
-      "count": 139
+      "count": 152
     }
   ],
   "featured_projects": [
@@ -77,8 +77,8 @@
     {
       "repo": "lancedb/lancedb",
       "label": "lancedb",
-      "merged_prs": 114,
-      "stars": 12100,
+      "merged_prs": 126,
+      "stars": 12103,
       "focus_en": "Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts",
       "focus_zh": "Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复",
       "highlights": ""
@@ -87,7 +87,7 @@
       "repo": "steipete/CodexBar",
       "label": "CodexBar",
       "merged_prs": 43,
-      "stars": 23805,
+      "stars": 23822,
       "focus_en": "Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation",
       "focus_zh": "用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存",
       "highlights": "LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314))"
@@ -96,7 +96,7 @@
       "repo": "jackwener/OpenCLI",
       "label": "OpenCLI",
       "merged_prs": 33,
-      "stars": 33594,
+      "stars": 33616,
       "focus_en": "Platform adapters, parser field fixes, session & cooldown robustness",
       "focus_zh": "平台适配器、解析字段修复、会话与冷却时间健壮性",
       "highlights": "Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · Xiaohongshu risk-control cooldown retry ([#2207](https://github.com/jackwener/OpenCLI/pull/2207)) · X profile recovery ([#2193](https://github.com/jackwener/OpenCLI/pull/2193))"
@@ -114,7 +114,7 @@
       "repo": "codewhale-hq/Codewhale",
       "label": "Codewhale",
       "merged_prs": 5,
-      "stars": 41271,
+      "stars": 41279,
       "focus_en": "Tooling & CLI integration fixes",
       "focus_zh": "工具链与 CLI 集成修复",
       "highlights": "session persists before stall recovery ([#3285](https://github.com/codewhale-hq/Codewhale/pull/3285)) · `@` completion file walk has a wall-clock budget ([#4367](https://github.com/codewhale-hq/Codewhale/pull/4367))"
@@ -141,16 +141,25 @@
       "repo": "lance-format/lance",
       "label": "lance",
       "merged_prs": 3,
-      "stars": 7463,
+      "stars": 7465,
       "focus_en": "Storage format & contract edge-case fixes",
       "focus_zh": "存储格式与契约边界修复",
+      "highlights": ""
+    },
+    {
+      "repo": "stablyai/orca",
+      "label": "orca",
+      "merged_prs": 2,
+      "stars": 194964,
+      "focus_en": "Agent IDE fix",
+      "focus_zh": "Agent IDE 修复",
       "highlights": ""
     },
     {
       "repo": "BigPizzaV3/CodexPlusPlus",
       "label": "CodexPlusPlus",
       "merged_prs": 2,
-      "stars": 33788,
+      "stars": 33811,
       "focus_en": "Provider & CLI fixes",
       "focus_zh": "Provider 与 CLI 修复",
       "highlights": "versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360))"
@@ -174,19 +183,10 @@
       "highlights": ""
     },
     {
-      "repo": "stablyai/orca",
-      "label": "orca",
-      "merged_prs": 1,
-      "stars": 192756,
-      "focus_en": "Agent IDE fix",
-      "focus_zh": "Agent IDE 修复",
-      "highlights": ""
-    },
-    {
       "repo": "hoangsonww/Claude-Code-Agent-Monitor",
       "label": "Claude Agent Monitor",
       "merged_prs": 1,
-      "stars": 1260,
+      "stars": 1261,
       "focus_en": "Agent monitoring fix",
       "focus_zh": "Agent 监控修复",
       "highlights": "non-negative subagent durations ([#171](https://github.com/hoangsonww/Claude-Code-Agent-Monitor/pull/171))"
