@@ -12,8 +12,8 @@
 [**上游贡献详情**](docs/upstream-contributions.md)
 
 <!-- AUTO:BADGES:START -->
-<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-237_merged-0EA5E9?style=flat-square&logo=github" alt="在 14 个外部开源仓库已合并 237 个上游 PR"></a>
-<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-126_merged-F97316?style=flat-square" alt="在 LanceDB 已合并 126 个 PR"></a>
+<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-248_merged-0EA5E9?style=flat-square&logo=github" alt="在 15 个外部开源仓库已合并 248 个上游 PR"></a>
+<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-134_merged-F97316?style=flat-square" alt="在 LanceDB 已合并 134 个 PR"></a>
 <a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.3-6366F1?style=flat-square" alt="memfw 最新发布 v0.8.3"></a>
 <!-- AUTO:BADGES:END -->
 
@@ -57,14 +57,14 @@
 ## ⬆️ 外部开源贡献战绩
 
 <!-- AUTO:UPSTREAM:START -->
-合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等）——用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。由 GitHub Actions 每日自动同步：当前 **14 个外部仓库共 237 个已合并 PR**，另有 **20 个开放中 PR**（同步于 `2026-12-19 UTC`）。
+合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等）——用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。由 GitHub Actions 每日自动同步：当前 **15 个外部仓库共 248 个已合并 PR**，另有 **18 个开放中 PR**（同步于 `2026-12-20 UTC`）。
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark-zh.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light-zh.svg" />
-  <img width="840" alt="外部开源贡献实时仪表盘（14 个仓库共 237 个 · 更新于 2026-12-19：lancedb 126, CodexBar 43, OpenCLI 33, claude_codex_bridge 9, Codewhale 5 等）" src="./assets/upstream-prs-light-zh.svg" />
+  <img width="840" alt="外部开源贡献实时仪表盘（15 个仓库共 248 个 · 更新于 2026-12-20：lancedb 134, CodexBar 43, OpenCLI 33, claude_codex_bridge 9, Codewhale 5 等）" src="./assets/upstream-prs-light-zh.svg" />
 </picture>
 
 *图表与下表由 [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml) 每日同源生成；原始数据见 [`data/profile-stats.json`](data/profile-stats.json)，逐 PR 高亮见 [`docs/upstream-contributions.md`](docs/upstream-contributions.md)。*
@@ -75,33 +75,34 @@
 
 | 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,103 | **126** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,822 | **43** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,616 | **33** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,111 | **134** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,847 | **43** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,639 | **33** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,279 | **5** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,288 | **5** |
 | [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,083 | **4** |
 
 <details>
-<summary>展开查看全部 14 个外部仓库明细（共 237 个已合并 PR）</summary>
+<summary>展开查看全部 15 个外部仓库明细（共 248 个已合并 PR）</summary>
 
 | 仓库 | 已合并贡献重点 | ⭐ | 已合并 PR |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,103 | **126** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,822 | **43** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,616 | **33** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复 | 12,111 | **134** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存 | 23,847 | **43** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、解析字段修复、会话与冷却时间健壮性 | 33,639 | **33** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,653 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,279 | **5** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,288 | **5** |
 | [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,083 | **4** |
-| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 65 | **4** |
-| [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,465 | **3** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 194,964 | **2** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,811 | **2** |
+| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 64 | **4** |
+| [lance-format/lance](https://github.com/lance-format/lance) | 存储格式与契约边界修复 | 7,466 | **3** |
+| [AGIHunt/blurt](https://github.com/AGIHunt/blurt) | The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Code, Codex and your other agents. Free and open source, for Mac, Windows and Linux. Agent 时代的输入法。 | 565 | **3** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE 修复 | 197,218 | **2** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,836 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,240 | **2** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **2** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,261 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |
-| **合计（14 个外部仓库）** | **自动同步于 `2026-12-19`** | — | **237** |
+| **合计（15 个外部仓库）** | **自动同步于 `2026-12-20`** | — | **248** |
 
 </details>
 <!-- AUTO:UPSTREAM:END -->
