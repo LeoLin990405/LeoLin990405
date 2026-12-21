@@ -19,6 +19,11 @@
 
 </div>
 
+> **"Open source is the closest thing we have to communism."**
+> 我认为开源项目是最接近共产主义的东西。
+>
+> I would rather make strong open-source infrastructure better upstream than reinvent wheels or chase maintainer vanity. When real usage exposes a gap, I ship the fix straight to upstream so everyone gets the upgrade.
+
 ## ✨ Thesis & Operating Principles
 
 **AI & Data Product Builder (PM + DA background)** shipping straight into production code — focused on **local-first personal memory**, **verification control planes**, and **data/DX contracts**, grounded by one invariant: **human > mechanism > model**.
