@@ -12,8 +12,8 @@
 [**Upstream PRs**](docs/upstream-contributions.md)
 
 <!-- AUTO:BADGES:START -->
-<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-261_merged-0EA5E9?style=flat-square&logo=github" alt="261 merged upstream pull requests across 15 external repos"></a>
-<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-145_merged-F97316?style=flat-square" alt="145 merged PRs in LanceDB"></a>
+<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-288_merged-0EA5E9?style=flat-square&logo=github" alt="288 merged upstream pull requests across 15 external repos"></a>
+<a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-163_merged-F97316?style=flat-square" alt="163 merged PRs in LanceDB"></a>
 <a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.7-6366F1?style=flat-square" alt="memfw latest release v0.8.7"></a>
 <!-- AUTO:BADGES:END -->
 
@@ -62,14 +62,14 @@ Benchmarks are dated and rerunnable. Null LoCoMo deltas, latency bottlenecks, an
 ## ⬆️ Upstream Open-Source Track Record
 
 <!-- AUTO:UPSTREAM:START -->
-Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos) — focused on **SDK developer experience (DX), cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: **261 merged PRs** across **15 external repositories**, plus **35 open** (`2026-12-21 UTC`).
+Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos) — focused on **SDK developer experience (DX), cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: **288 merged PRs** across **15 external repositories**, plus **22 open** (`2026-12-21 UTC`).
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light.svg" />
-  <img width="840" alt="Live upstream OSS contribution dashboard (261 merged across 15 repos as of 2026-12-21: lancedb 145, CodexBar 43, OpenCLI 35, claude_codex_bridge 9, Codewhale 5, ...)" src="./assets/upstream-prs-light.svg" />
+  <img width="840" alt="Live upstream OSS contribution dashboard (288 merged across 15 repos as of 2026-12-21: lancedb 163, CodexBar 50, OpenCLI 35, claude_codex_bridge 9, Codewhale 5, ...)" src="./assets/upstream-prs-light.svg" />
 </picture>
 
 *Dashboard and tables below are auto-synced daily by [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml); raw snapshot in [`data/profile-stats.json`](data/profile-stats.json), per-PR highlights in [`docs/upstream-contributions.md`](docs/upstream-contributions.md).*
@@ -80,34 +80,34 @@ Merged pull requests in **external open-source repositories** (excluding persona
 
 | Repository | Focus of merged contributions | ⭐ | Merged PRs |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,116 | **145** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,855 | **43** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,672 | **35** |
-| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,653 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,300 | **5** |
-| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,083 | **4** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,120 | **163** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,858 | **50** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,690 | **35** |
+| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,654 | **9** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,301 | **5** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 201,350 | **4** |
 
 <details>
-<summary>View all 15 external repositories (261 merged PRs)</summary>
+<summary>View all 15 external repositories (288 merged PRs)</summary>
 
 | Repository | Focus of merged contributions | ⭐ | Merged PRs |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,116 | **145** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,855 | **43** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,672 | **35** |
-| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,653 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,300 | **5** |
-| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,083 | **4** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts | 12,120 | **163** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation | 23,858 | **50** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, parser field fixes, session & cooldown robustness | 33,690 | **35** |
+| [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,654 | **9** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,301 | **5** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 201,350 | **4** |
+| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,084 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | Workflow fixes & adapters | 63 | **4** |
-| [lance-format/lance](https://github.com/lance-format/lance) | Storage format & contract edge-case fixes | 7,467 | **3** |
-| [AGIHunt/blurt](https://github.com/AGIHunt/blurt) | The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Code, Codex and your other agents. Free and open source, for Mac, Windows and Linux. Agent 时代的输入法。 | 566 | **3** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Agent IDE fix | 200,128 | **2** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,854 | **2** |
+| [lance-format/lance](https://github.com/lance-format/lance) | Storage format & contract edge-case fixes | 7,470 | **3** |
+| [AGIHunt/blurt](https://github.com/AGIHunt/blurt) | The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Code, Codex and your other agents. Free and open source, for Mac, Windows and Linux. Agent 时代的输入法。 | 567 | **3** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,860 | **2** |
 | [steipete/RepoBar](https://github.com/steipete/RepoBar) | Repo menu-bar utility fixes | 2,239 | **2** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | Backup CLI fix | 249 | **2** |
 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent monitoring fix | 1,264 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon agent fix | 0 | **1** |
-| **Total (15 external repos)** | **Auto-synced `2026-12-21`** | — | **261** |
+| **Total (15 external repos)** | **Auto-synced `2026-12-21`** | — | **288** |
 
 </details>
 <!-- AUTO:UPSTREAM:END -->

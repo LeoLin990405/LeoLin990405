@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-21T07:12:49Z",
+  "updated_at": "2026-12-21T14:45:03Z",
   "updated_date": "2026-12-21",
-  "total_merged": 261,
-  "total_open": 35,
+  "total_merged": 288,
+  "total_open": 22,
   "repo_count": 15,
-  "lancedb_merged": 145,
+  "lancedb_merged": 163,
   "memfw_release": "v0.8.7",
   "monthly_merged": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "month": "2026-12",
-      "count": 176
+      "count": 203
     }
   ],
   "featured_projects": [
@@ -77,8 +77,8 @@
     {
       "repo": "lancedb/lancedb",
       "label": "lancedb",
-      "merged_prs": 145,
-      "stars": 12116,
+      "merged_prs": 163,
+      "stars": 12120,
       "focus_en": "Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts",
       "focus_zh": "Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复",
       "highlights": ""
@@ -86,8 +86,8 @@
     {
       "repo": "steipete/CodexBar",
       "label": "CodexBar",
-      "merged_prs": 43,
-      "stars": 23855,
+      "merged_prs": 50,
+      "stars": 23858,
       "focus_en": "Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation",
       "focus_zh": "用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存",
       "highlights": "LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314))"
@@ -96,7 +96,7 @@
       "repo": "jackwener/OpenCLI",
       "label": "OpenCLI",
       "merged_prs": 35,
-      "stars": 33672,
+      "stars": 33690,
       "focus_en": "Platform adapters, parser field fixes, session & cooldown robustness",
       "focus_zh": "平台适配器、解析字段修复、会话与冷却时间健壮性",
       "highlights": "Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · Xiaohongshu risk-control cooldown retry ([#2207](https://github.com/jackwener/OpenCLI/pull/2207)) · X profile recovery ([#2193](https://github.com/jackwener/OpenCLI/pull/2193))"
@@ -105,7 +105,7 @@
       "repo": "SeemSeam/claude_codex_bridge",
       "label": "claude_codex_bridge",
       "merged_prs": 9,
-      "stars": 3653,
+      "stars": 3654,
       "focus_en": "Multi-backend bridging & encoding fixes",
       "focus_zh": "多后端桥接与编码修复",
       "highlights": "Qwen Code CLI provider ([#124](https://github.com/SeemSeam/claude_codex_bridge/pull/124)) · GitHub Copilot CLI provider ([#122](https://github.com/SeemSeam/claude_codex_bridge/pull/122))"
@@ -114,16 +114,25 @@
       "repo": "codewhale-hq/Codewhale",
       "label": "Codewhale",
       "merged_prs": 5,
-      "stars": 41300,
+      "stars": 41301,
       "focus_en": "Tooling & CLI integration fixes",
       "focus_zh": "工具链与 CLI 集成修复",
       "highlights": "session persists before stall recovery ([#3285](https://github.com/codewhale-hq/Codewhale/pull/3285)) · `@` completion file walk has a wall-clock budget ([#4367](https://github.com/codewhale-hq/Codewhale/pull/4367))"
     },
     {
+      "repo": "stablyai/orca",
+      "label": "orca",
+      "merged_prs": 4,
+      "stars": 201350,
+      "focus_en": "Agent IDE fix",
+      "focus_zh": "Agent IDE 修复",
+      "highlights": ""
+    },
+    {
       "repo": "steipete/oracle",
       "label": "oracle",
       "merged_prs": 4,
-      "stars": 4083,
+      "stars": 4084,
       "focus_en": "Agent CLI stability & integration fixes",
       "focus_zh": "Agent CLI 稳定性与集成修复",
       "highlights": "completion proof for short captures ([#293](https://github.com/steipete/oracle/pull/293)) · hidden-window prompt submission ([#302](https://github.com/steipete/oracle/pull/302))"
@@ -141,7 +150,7 @@
       "repo": "lance-format/lance",
       "label": "lance",
       "merged_prs": 3,
-      "stars": 7467,
+      "stars": 7470,
       "focus_en": "Storage format & contract edge-case fixes",
       "focus_zh": "存储格式与契约边界修复",
       "highlights": ""
@@ -150,25 +159,16 @@
       "repo": "AGIHunt/blurt",
       "label": "blurt",
       "merged_prs": 3,
-      "stars": 566,
+      "stars": 567,
       "focus_en": "The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Code, Codex and your other agents. Free and open source, for Mac, Windows and Linux. Agent 时代的输入法。",
       "focus_zh": "The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Code, Codex and your other agents. Free and open source, for Mac, Windows and Linux. Agent 时代的输入法。",
-      "highlights": ""
-    },
-    {
-      "repo": "stablyai/orca",
-      "label": "orca",
-      "merged_prs": 2,
-      "stars": 200128,
-      "focus_en": "Agent IDE fix",
-      "focus_zh": "Agent IDE 修复",
       "highlights": ""
     },
     {
       "repo": "BigPizzaV3/CodexPlusPlus",
       "label": "CodexPlusPlus",
       "merged_prs": 2,
-      "stars": 33854,
+      "stars": 33860,
       "focus_en": "Provider & CLI fixes",
       "focus_zh": "Provider 与 CLI 修复",
       "highlights": "versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360))"
