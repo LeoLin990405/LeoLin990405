@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="796" viewBox="0 0 840 796" role="img">
-<title>外部开源贡献仪表盘：15 个仓库共 288 个已合并 PR，22 个开放中（2026-12-21）。lancedb 163, CodexBar 50, OpenCLI 35, claude_codex_bridge 9, Codewhale 5, orca 4, oracle 4, wuu 4, lance 3, blurt 3, CodexPlusPlus 2, RepoBar 2, milvus-backup 2, Claude Agent Monitor 1, recon-agent 1。</title>
+<title>外部开源贡献仪表盘：15 个仓库共 289 个已合并 PR，27 个开放中（2026-12-22）。lancedb 163, CodexBar 51, OpenCLI 35, claude_codex_bridge 9, Codewhale 5, orca 4, oracle 4, wuu 4, lance 3, blurt 3, CodexPlusPlus 2, RepoBar 2, milvus-backup 2, Claude Agent Monitor 1, recon-agent 1。</title>
 <style>
   @keyframes barGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
   @keyframes barRise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
@@ -10,11 +10,11 @@
 </style>
 <rect width="840" height="796" rx="16" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="34" fill="#f1f5f9" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700">外部开源贡献仪表盘</text>
-<text x="24" y="56" fill="#94a3b8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">不含个人 / 雇主 / 课程仓库 · GitHub Actions 自动同步于 2026-12-21</text>
+<text x="24" y="56" fill="#94a3b8" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">不含个人 / 雇主 / 课程仓库 · GitHub Actions 自动同步于 2026-12-22</text>
 <line x1="24" y1="68" x2="816" y2="68" stroke="#21262d" stroke-width="1"/>
 <rect x="24" y="80" width="186" height="66" rx="10" fill="#161b22" stroke="#30363d"/>
 <rect x="36" y="92" width="24" height="3" rx="1.5" fill="#FB923C"/>
-<text x="36" y="118" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">288</text>
+<text x="36" y="118" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">289</text>
 <text x="36" y="136" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">外部已合并 PR</text>
 <rect x="226" y="80" width="186" height="66" rx="10" fill="#161b22" stroke="#30363d"/>
 <rect x="238" y="92" width="24" height="3" rx="1.5" fill="#818CF8"/>
@@ -26,50 +26,50 @@
 <text x="440" y="136" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">外部仓库数</text>
 <rect x="630" y="80" width="186" height="66" rx="10" fill="#161b22" stroke="#30363d"/>
 <rect x="642" y="92" width="24" height="3" rx="1.5" fill="#8b949e"/>
-<text x="642" y="118" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">22</text>
+<text x="642" y="118" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">27</text>
 <text x="642" y="136" fill="#8b949e" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">当前开放中 PR</text>
 <text x="234" y="178" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">lancedb</text>
 <rect x="246" y="167" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 167)"><rect class="bar-fill" style="animation-delay: 0.00s" width="358.00" height="14" rx="4" fill="#FB923C"/></g>
 <text x="646" y="178" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">163</text>
-<text x="708" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">56.6%</text>
-<text x="814" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">12,120★</text>
+<text x="708" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">56.4%</text>
+<text x="814" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">12,119★</text>
 <text x="234" y="208" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">CodexBar</text>
 <rect x="246" y="197" width="358" height="14" rx="4" fill="#21262d"/>
-<g transform="translate(246, 197)"><rect class="bar-fill" style="animation-delay: 0.04s" width="109.82" height="14" rx="4" fill="#818CF8"/></g>
-<text x="646" y="208" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">50</text>
-<text x="708" y="208" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">17.4%</text>
-<text x="814" y="208" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">23,858★</text>
+<g transform="translate(246, 197)"><rect class="bar-fill" style="animation-delay: 0.04s" width="112.01" height="14" rx="4" fill="#818CF8"/></g>
+<text x="646" y="208" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">51</text>
+<text x="708" y="208" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">17.6%</text>
+<text x="814" y="208" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">23,868★</text>
 <text x="234" y="238" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">OpenCLI</text>
 <rect x="246" y="227" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 227)"><rect class="bar-fill" style="animation-delay: 0.07s" width="76.87" height="14" rx="4" fill="#818CF8"/></g>
 <text x="646" y="238" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">35</text>
-<text x="708" y="238" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">12.2%</text>
-<text x="814" y="238" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">33,690★</text>
+<text x="708" y="238" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">12.1%</text>
+<text x="814" y="238" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">33,704★</text>
 <text x="234" y="268" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">claude_codex_bridge</text>
 <rect x="246" y="257" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 257)"><rect class="bar-fill" style="animation-delay: 0.11s" width="19.77" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="268" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">9</text>
 <text x="708" y="268" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">3.1%</text>
-<text x="814" y="268" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">3,654★</text>
+<text x="814" y="268" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">3,653★</text>
 <text x="234" y="298" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">Codewhale</text>
 <rect x="246" y="287" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 287)"><rect class="bar-fill" style="animation-delay: 0.14s" width="10.98" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="298" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">5</text>
 <text x="708" y="298" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">1.7%</text>
-<text x="814" y="298" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">41,301★</text>
+<text x="814" y="298" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">41,305★</text>
 <text x="234" y="328" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">orca</text>
 <rect x="246" y="317" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 317)"><rect class="bar-fill" style="animation-delay: 0.18s" width="8.79" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="328" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">4</text>
 <text x="708" y="328" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">1.4%</text>
-<text x="814" y="328" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">201,350★</text>
+<text x="814" y="328" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">203,194★</text>
 <text x="234" y="358" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">oracle</text>
 <rect x="246" y="347" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 347)"><rect class="bar-fill" style="animation-delay: 0.21s" width="8.79" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="358" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">4</text>
 <text x="708" y="358" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">1.4%</text>
-<text x="814" y="358" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">4,084★</text>
+<text x="814" y="358" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">4,083★</text>
 <text x="234" y="388" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">wuu</text>
 <rect x="246" y="377" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 377)"><rect class="bar-fill" style="animation-delay: 0.25s" width="8.79" height="14" rx="4" fill="#7C75F5"/></g>
@@ -81,7 +81,7 @@
 <g transform="translate(246, 407)"><rect class="bar-fill" style="animation-delay: 0.28s" width="8.00" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="418" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">3</text>
 <text x="708" y="418" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">1.0%</text>
-<text x="814" y="418" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">7,470★</text>
+<text x="814" y="418" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">7,472★</text>
 <text x="234" y="448" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">blurt</text>
 <rect x="246" y="437" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 437)"><rect class="bar-fill" style="animation-delay: 0.32s" width="8.00" height="14" rx="4" fill="#7C75F5"/></g>
@@ -93,13 +93,13 @@
 <g transform="translate(246, 467)"><rect class="bar-fill" style="animation-delay: 0.35s" width="8.00" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="478" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">2</text>
 <text x="708" y="478" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">0.7%</text>
-<text x="814" y="478" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">33,860★</text>
+<text x="814" y="478" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">33,875★</text>
 <text x="234" y="508" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">RepoBar</text>
 <rect x="246" y="497" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 497)"><rect class="bar-fill" style="animation-delay: 0.39s" width="8.00" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="508" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">2</text>
 <text x="708" y="508" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">0.7%</text>
-<text x="814" y="508" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">2,239★</text>
+<text x="814" y="508" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">2,240★</text>
 <text x="234" y="538" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">milvus-backup</text>
 <rect x="246" y="527" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 527)"><rect class="bar-fill" style="animation-delay: 0.42s" width="8.00" height="14" rx="4" fill="#7C75F5"/></g>
@@ -111,7 +111,7 @@
 <g transform="translate(246, 557)"><rect class="bar-fill" style="animation-delay: 0.46s" width="8.00" height="14" rx="4" fill="#7C75F5"/></g>
 <text x="646" y="568" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">1</text>
 <text x="708" y="568" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="end">0.3%</text>
-<text x="814" y="568" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">1,264★</text>
+<text x="814" y="568" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">1,265★</text>
 <text x="234" y="598" fill="#e2e8f0" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, WenQuanYi Micro Hei, ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" text-anchor="end">recon-agent</text>
 <rect x="246" y="587" width="358" height="14" rx="4" fill="#21262d"/>
 <g transform="translate(246, 587)"><rect class="bar-fill" style="animation-delay: 0.49s" width="8.00" height="14" rx="4" fill="#7C75F5"/></g>
@@ -127,8 +127,8 @@
 <g transform="translate(154.50, 754.00)"><rect class="bar-rise" style="animation-delay: 0.05s" width="46.00" height="6.00" rx="5" fill="#38BDF8"/></g>
 <text x="177.50" y="748.00" text-anchor="middle" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">18</text>
 <text x="177.50" y="778" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">2026-06</text>
-<g transform="translate(251.50, 753.59)"><rect class="bar-rise" style="animation-delay: 0.10s" width="46.00" height="6.41" rx="5" fill="#38BDF8"/></g>
-<text x="274.50" y="747.59" text-anchor="middle" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">21</text>
+<g transform="translate(251.50, 753.62)"><rect class="bar-rise" style="animation-delay: 0.10s" width="46.00" height="6.38" rx="5" fill="#38BDF8"/></g>
+<text x="274.50" y="747.62" text-anchor="middle" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">21</text>
 <text x="274.50" y="778" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">2026-07</text>
 <g transform="translate(348.50, 754.00)"><rect class="bar-rise" style="animation-delay: 0.15s" width="46.00" height="6.00" rx="5" fill="#38BDF8"/></g>
 <text x="371.50" y="748.00" text-anchor="middle" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">6</text>
@@ -143,6 +143,6 @@
 <text x="662.50" y="748.00" text-anchor="middle" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">4</text>
 <text x="662.50" y="778" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">2026-11</text>
 <g transform="translate(736.50, 698.00)"><rect class="bar-rise" style="animation-delay: 0.35s" width="46.00" height="62.00" rx="5" fill="#FB923C"/></g>
-<text x="759.50" y="692.00" text-anchor="middle" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">203</text>
+<text x="759.50" y="692.00" text-anchor="middle" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">204</text>
 <text x="759.50" y="778" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">2026-12</text>
 </svg>
