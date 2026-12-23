@@ -1,12 +1,15 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-23T07:11:36Z",
+  "updated_at": "2026-12-23T13:44:18Z",
   "updated_date": "2026-12-23",
-  "total_merged": 316,
-  "total_open": 31,
+  "total_merged": 338,
+  "total_open": 20,
   "repo_count": 15,
-  "lancedb_merged": 174,
+  "lancedb_merged": 184,
+  "codexbar_merged": 79,
+  "opencli_merged": 35,
+  "orca_merged": 4,
   "memfw_release": "v0.8.7",
   "monthly_merged": [
     {
@@ -39,7 +42,7 @@
     },
     {
       "month": "2026-12",
-      "count": 231
+      "count": 253
     }
   ],
   "featured_projects": [
@@ -77,35 +80,35 @@
     {
       "repo": "lancedb/lancedb",
       "label": "lancedb",
-      "merged_prs": 174,
-      "stars": 12124,
-      "focus_en": "Rust/Python hybrid-search `_distance` synthesis, IVF_RQ bounds, `merge_insert` schema & `BlobFile` contracts",
-      "focus_zh": "Rust/Python 混合检索 `_distance` 合成、IVF_RQ 边界校验、`merge_insert` schema 与 `BlobFile` 契约修复",
-      "highlights": ""
+      "merged_prs": 184,
+      "stars": 12126,
+      "focus_en": "Rust/Python/Node.js SDK contracts, Arrow schema & temporal types, hybrid search, embeddings & CLI SQL classification",
+      "focus_zh": "Rust/Python/Node.js SDK 契约、Arrow Schema 与时间类型、混合检索、Embeddings 与 CLI SQL 分类",
+      "highlights": "Node.js nested temporal conversion ([#7004](https://github.com/lancedb/lancedb/pull/7004)) · recursive Arrow Schema/Data checks ([#7001](https://github.com/lancedb/lancedb/pull/7001)) · field metadata & row-count validation ([#7000](https://github.com/lancedb/lancedb/pull/7000), [#6998](https://github.com/lancedb/lancedb/pull/6998)) · multi-batch CLI SQL results ([#6994](https://github.com/lancedb/lancedb/pull/6994))"
     },
     {
       "repo": "steipete/CodexBar",
       "label": "CodexBar",
-      "merged_prs": 67,
-      "stars": 23880,
-      "focus_en": "Usage/plan parsing, zero-quota vs unavailable classification, scoped cookie/header cache isolation",
-      "focus_zh": "用量/套餐解析、零配额与不可用状态分类、按作用域隔离的 cookie/header 缓存",
-      "highlights": "LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697)) · empty Personal usage responses retry and keep the last good card ([#3128](https://github.com/steipete/CodexBar/pull/3128)) · live rollouts no longer starve cost updates ([#3314](https://github.com/steipete/CodexBar/pull/3314))"
+      "merged_prs": 79,
+      "stars": 23881,
+      "focus_en": "Multi-provider usage/plan parsing (Doubao, MiniMax, DeepSeek, WorkBuddy, LongCat), quota classification & credential isolation",
+      "focus_zh": "多模型用量与套餐解析（Doubao、MiniMax、DeepSeek、WorkBuddy、LongCat）、配额状态分类与凭据作用域隔离",
+      "highlights": "Doubao Agent Plan fallback & AK/SK isolation ([#5780](https://github.com/steipete/CodexBar/pull/5780), [#5781](https://github.com/steipete/CodexBar/pull/5781)) · MiniMax pagination & retry cancellation ([#5771](https://github.com/steipete/CodexBar/pull/5771), [#5762](https://github.com/steipete/CodexBar/pull/5762)) · DeepSeek currency scoping ([#5758](https://github.com/steipete/CodexBar/pull/5758)) · LongCat provider ([#1697](https://github.com/steipete/CodexBar/pull/1697))"
     },
     {
       "repo": "jackwener/OpenCLI",
       "label": "OpenCLI",
       "merged_prs": 35,
-      "stars": 33731,
-      "focus_en": "Platform adapters, parser field fixes, session & cooldown robustness",
-      "focus_zh": "平台适配器、解析字段修复、会话与冷却时间健壮性",
-      "highlights": "Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · Xiaohongshu risk-control cooldown retry ([#2207](https://github.com/jackwener/OpenCLI/pull/2207)) · X profile recovery ([#2193](https://github.com/jackwener/OpenCLI/pull/2193))"
+      "stars": 33742,
+      "focus_en": "Platform adapters, OOPIF browser automation, parser recovery & adapter configuration controls",
+      "focus_zh": "平台适配器、OOPIF 浏览器自动化、解析器修复与适配器配置控制",
+      "highlights": "Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · OOPIF debugger targets ([#2684](https://github.com/jackwener/OpenCLI/pull/2684)) · local file paste ([#2935](https://github.com/jackwener/OpenCLI/pull/2935)) · built-in adapter toggle ([#2936](https://github.com/jackwener/OpenCLI/pull/2936))"
     },
     {
       "repo": "SeemSeam/claude_codex_bridge",
       "label": "claude_codex_bridge",
       "merged_prs": 9,
-      "stars": 3653,
+      "stars": 3654,
       "focus_en": "Multi-backend bridging & encoding fixes",
       "focus_zh": "多后端桥接与编码修复",
       "highlights": "Qwen Code CLI provider ([#124](https://github.com/SeemSeam/claude_codex_bridge/pull/124)) · GitHub Copilot CLI provider ([#122](https://github.com/SeemSeam/claude_codex_bridge/pull/122))"
@@ -114,7 +117,7 @@
       "repo": "codewhale-hq/Codewhale",
       "label": "Codewhale",
       "merged_prs": 5,
-      "stars": 41310,
+      "stars": 41311,
       "focus_en": "Tooling & CLI integration fixes",
       "focus_zh": "工具链与 CLI 集成修复",
       "highlights": "session persists before stall recovery ([#3285](https://github.com/codewhale-hq/Codewhale/pull/3285)) · `@` completion file walk has a wall-clock budget ([#4367](https://github.com/codewhale-hq/Codewhale/pull/4367))"
@@ -123,16 +126,16 @@
       "repo": "stablyai/orca",
       "label": "orca",
       "merged_prs": 4,
-      "stars": 205978,
-      "focus_en": "Agent IDE fix",
-      "focus_zh": "Agent IDE 修复",
-      "highlights": ""
+      "stars": 206995,
+      "focus_en": "Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates",
+      "focus_zh": "标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新",
+      "highlights": "strip post-prefix tab spinners ([#75883](https://github.com/stablyai/orca/pull/75883)) · statusBarItems limits docs ([#75884](https://github.com/stablyai/orca/pull/75884)) · keep usage submenu in bounds ([#72804](https://github.com/stablyai/orca/pull/72804)) · Homebrew MiMo Code upgrade ([#67188](https://github.com/stablyai/orca/pull/67188))"
     },
     {
       "repo": "steipete/oracle",
       "label": "oracle",
       "merged_prs": 4,
-      "stars": 4082,
+      "stars": 4081,
       "focus_en": "Agent CLI stability & integration fixes",
       "focus_zh": "Agent CLI 稳定性与集成修复",
       "highlights": "completion proof for short captures ([#293](https://github.com/steipete/oracle/pull/293)) · hidden-window prompt submission ([#302](https://github.com/steipete/oracle/pull/302))"
@@ -150,25 +153,25 @@
       "repo": "lance-format/lance",
       "label": "lance",
       "merged_prs": 3,
-      "stars": 7473,
-      "focus_en": "Storage format & contract edge-case fixes",
-      "focus_zh": "存储格式与契约边界修复",
-      "highlights": ""
+      "stars": 7475,
+      "focus_en": "Index freshness snapshot eviction, bounded retention & row-id fragment move tracing",
+      "focus_zh": "索引新鲜度快照驱逐性能、有界内存留存与 row-id 分片迁移追踪",
+      "highlights": "avoid quadratic snapshot eviction ([#12475](https://github.com/lance-format/lance/pull/12475)) · bound snapshot retention ([#12467](https://github.com/lance-format/lance/pull/12467)) · trace row-id fragment moves ([#12459](https://github.com/lance-format/lance/pull/12459))"
     },
     {
       "repo": "AGIHunt/blurt",
       "label": "blurt",
       "merged_prs": 3,
       "stars": 568,
-      "focus_en": "The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Code, Codex and your other agents. Free and open source, for Mac, Windows and Linux. Agent 时代的输入法。",
-      "focus_zh": "The keyboard for the agent era: dictation, copy text from screen, translation, snaps and screen recordings for Claude Code, Codex and your other agents. Free and open source, for Mac, Windows and Linux. Agent 时代的输入法。",
-      "highlights": ""
+      "focus_en": "FunAsrOnnx recognizer reuse, mixed CJK/ASCII overlay wrapping & ModelScope HTTP Range resume",
+      "focus_zh": "FunAsrOnnx 识别器复用、中英混排悬浮层换行与 ModelScope HTTP Range 断点续传",
+      "highlights": "reuse FunAsrOnnx recognizer ([#177](https://github.com/AGIHunt/blurt/pull/177)) · mixed CJK/ASCII card wrapping ([#176](https://github.com/AGIHunt/blurt/pull/176)) · auto-resume dropped ModelScope downloads ([#179](https://github.com/AGIHunt/blurt/pull/179))"
     },
     {
       "repo": "BigPizzaV3/CodexPlusPlus",
       "label": "CodexPlusPlus",
       "merged_prs": 2,
-      "stars": 33894,
+      "stars": 33903,
       "focus_en": "Provider & CLI fixes",
       "focus_zh": "Provider 与 CLI 修复",
       "highlights": "versioned base URL kept ([#1363](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1363)) · graceful inject fallback ([#1360](https://github.com/BigPizzaV3/CodexPlusPlus/pull/1360))"
