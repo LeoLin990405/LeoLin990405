@@ -7,7 +7,7 @@ This page is auto-synced daily alongside [`../README.md`](../README.md) by
 per-PR highlights from [`../data/repo-focus.json`](../data/repo-focus.json).
 
 <!-- AUTO:DOCS_UPSTREAM:START -->
-**Updated 2026-12-23:** **338 merged** across the **15 external repositories** below, **20 currently open**. Star counts are fetched live from the GitHub API.
+**Updated 2026-12-23:** **338 merged** across the **15 external repositories** below, **23 currently open**. Star counts are fetched live from the GitHub API.
 
 <div align="center">
 
@@ -26,7 +26,7 @@ per-PR highlights from [`../data/repo-focus.json`](../data/repo-focus.json).
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,742 | **35** | Kimi web adapter, 21 commands ([#1804](https://github.com/jackwener/OpenCLI/pull/1804)) · OOPIF debugger targets ([#2684](https://github.com/jackwener/OpenCLI/pull/2684)) · local file paste ([#2935](https://github.com/jackwener/OpenCLI/pull/2935)) · built-in adapter toggle ([#2936](https://github.com/jackwener/OpenCLI/pull/2936)) |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 3,654 | **9** | Qwen Code CLI provider ([#124](https://github.com/SeemSeam/claude_codex_bridge/pull/124)) · GitHub Copilot CLI provider ([#122](https://github.com/SeemSeam/claude_codex_bridge/pull/122)) |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,311 | **5** | session persists before stall recovery ([#3285](https://github.com/codewhale-hq/Codewhale/pull/3285)) · `@` completion file walk has a wall-clock budget ([#4367](https://github.com/codewhale-hq/Codewhale/pull/4367)) |
-| [stablyai/orca](https://github.com/stablyai/orca) | 206,995 | **4** | strip post-prefix tab spinners ([#75883](https://github.com/stablyai/orca/pull/75883)) · statusBarItems limits docs ([#75884](https://github.com/stablyai/orca/pull/75884)) · keep usage submenu in bounds ([#72804](https://github.com/stablyai/orca/pull/72804)) · Homebrew MiMo Code upgrade ([#67188](https://github.com/stablyai/orca/pull/67188)) |
+| [stablyai/orca](https://github.com/stablyai/orca) | 206,998 | **4** | strip post-prefix tab spinners ([#75883](https://github.com/stablyai/orca/pull/75883)) · statusBarItems limits docs ([#75884](https://github.com/stablyai/orca/pull/75884)) · keep usage submenu in bounds ([#72804](https://github.com/stablyai/orca/pull/72804)) · Homebrew MiMo Code upgrade ([#67188](https://github.com/stablyai/orca/pull/67188)) |
 | [steipete/oracle](https://github.com/steipete/oracle) | 4,081 | **4** | completion proof for short captures ([#293](https://github.com/steipete/oracle/pull/293)) · hidden-window prompt submission ([#302](https://github.com/steipete/oracle/pull/302)) |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 63 | **4** | background-command ownership ([#195](https://github.com/blueberrycongee/wuu/pull/195)) · stable tool prefix ([#194](https://github.com/blueberrycongee/wuu/pull/194)) |
 | [lance-format/lance](https://github.com/lance-format/lance) | 7,475 | **3** | avoid quadratic snapshot eviction ([#12475](https://github.com/lance-format/lance/pull/12475)) · bound snapshot retention ([#12467](https://github.com/lance-format/lance/pull/12467)) · trace row-id fragment moves ([#12459](https://github.com/lance-format/lance/pull/12459)) |

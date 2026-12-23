@@ -28,7 +28,7 @@
     <text x="979" y="192" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="700">35</text>
     <text x="979" y="213" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">jackwener/OpenCLI</text>
     <line x1="758" y1="226" x2="1160" y2="226" stroke="#30363D" stroke-width="1"/>
-    <text x="778" y="252" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">15 个外部仓库  /  20 个开放中  /  memfw v0.8.7</text>
+    <text x="778" y="252" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">15 个外部仓库  /  23 个开放中  /  memfw v0.8.7</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="8" fill="none" stroke="#30363D" stroke-width="1"/>
 </svg>

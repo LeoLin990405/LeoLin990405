@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "username": "LeoLin990405",
-  "updated_at": "2026-12-23T13:44:18Z",
+  "updated_at": "2026-12-23T13:46:21Z",
   "updated_date": "2026-12-23",
   "total_merged": 338,
-  "total_open": 20,
+  "total_open": 23,
   "repo_count": 15,
   "lancedb_merged": 184,
   "codexbar_merged": 79,
@@ -126,7 +126,7 @@
       "repo": "stablyai/orca",
       "label": "orca",
       "merged_prs": 4,
-      "stars": 206995,
+      "stars": 206998,
       "focus_en": "Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates",
       "focus_zh": "标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新",
       "highlights": "strip post-prefix tab spinners ([#75883](https://github.com/stablyai/orca/pull/75883)) · statusBarItems limits docs ([#75884](https://github.com/stablyai/orca/pull/75884)) · keep usage submenu in bounds ([#72804](https://github.com/stablyai/orca/pull/72804)) · Homebrew MiMo Code upgrade ([#67188](https://github.com/stablyai/orca/pull/67188))"

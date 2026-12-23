@@ -32,7 +32,7 @@
 ## 外部开源贡献记录
 
 <!-- AUTO:UPSTREAM:START -->
-合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等），用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。由 GitHub Actions 每日自动同步：当前 **15 个外部仓库共 338 个已合并 PR**，另有 **20 个开放中 PR**（同步于 `2026-12-23 UTC`）。
+合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等），用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。由 GitHub Actions 每日自动同步：当前 **15 个外部仓库共 338 个已合并 PR**，另有 **23 个开放中 PR**（同步于 `2026-12-23 UTC`）。
 
 <div align="center">
 
@@ -55,7 +55,7 @@
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、OOPIF 浏览器自动化、解析器修复与适配器配置控制 | 33,742 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,654 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 206,995 | **4** |
+| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 206,998 | **4** |
 
 <details>
 <summary>展开查看全部 15 个外部仓库明细（共 338 个已合并 PR）</summary>
@@ -67,7 +67,7 @@
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、OOPIF 浏览器自动化、解析器修复与适配器配置控制 | 33,742 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,654 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 206,995 | **4** |
+| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 206,998 | **4** |
 | [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,081 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 63 | **4** |
 | [lance-format/lance](https://github.com/lance-format/lance) | 索引新鲜度快照驱逐性能、有界内存留存与 row-id 分片迁移追踪 | 7,475 | **3** |

@@ -32,7 +32,7 @@
 ## Upstream Open-Source Track Record
 
 <!-- AUTO:UPSTREAM:START -->
-Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos): focused on **SDK developer experience (DX), cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: **338 merged PRs** across **15 external repositories**, plus **20 open** (`2026-12-23 UTC`).
+Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos): focused on **SDK developer experience (DX), cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: **338 merged PRs** across **15 external repositories**, plus **23 open** (`2026-12-23 UTC`).
 
 <div align="center">
 
@@ -55,7 +55,7 @@ Merged pull requests in **external open-source repositories** (excluding persona
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, OOPIF browser automation, parser recovery & adapter configuration controls | 33,742 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,654 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 206,995 | **4** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 206,998 | **4** |
 
 <details>
 <summary>View all 15 external repositories (338 merged PRs)</summary>
@@ -67,7 +67,7 @@ Merged pull requests in **external open-source repositories** (excluding persona
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, OOPIF browser automation, parser recovery & adapter configuration controls | 33,742 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,654 | **9** |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 206,995 | **4** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 206,998 | **4** |
 | [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,081 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | Workflow fixes & adapters | 63 | **4** |
 | [lance-format/lance](https://github.com/lance-format/lance) | Index freshness snapshot eviction, bounded retention & row-id fragment move tracing | 7,475 | **3** |
