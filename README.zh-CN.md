@@ -16,9 +16,9 @@
 [**上游贡献详情**](docs/upstream-contributions.md)
 
 <!-- AUTO:BADGES:START -->
-<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-338_merged-C83E2B?style=flat-square&logo=github" alt="在 15 个外部开源仓库已合并 338 个上游 PR"></a>
+<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-341_merged-C83E2B?style=flat-square&logo=github" alt="在 15 个外部开源仓库已合并 341 个上游 PR"></a>
 <a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-184_merged-111317?style=flat-square" alt="在 LanceDB 已合并 184 个 PR"></a>
-<a href="https://github.com/steipete/CodexBar/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/CodexBar-79_merged-1D4ED8?style=flat-square" alt="在 CodexBar 已合并 79 个 PR"></a>
+<a href="https://github.com/steipete/CodexBar/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/CodexBar-82_merged-1D4ED8?style=flat-square" alt="在 CodexBar 已合并 82 个 PR"></a>
 <a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.7-4B5563?style=flat-square" alt="memfw 最新发布 v0.8.7"></a>
 <!-- AUTO:BADGES:END -->
 
@@ -32,14 +32,14 @@
 ## 外部开源贡献记录
 
 <!-- AUTO:UPSTREAM:START -->
-合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等），用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。由 GitHub Actions 每日自动同步：当前 **15 个外部仓库共 338 个已合并 PR**，另有 **23 个开放中 PR**（同步于 `2026-12-23 UTC`）。
+合进**外部开源仓库**的 pull request（排除个人、雇主与课程仓库）。聚焦 **SDK 开发者体验（DX）、跨语言接口一致性与数据正确性边界**（`limit(0)`、schema 契约、静默丢列等），用 DA 的口径严谨度与 PM 的用户视角直接进上游源码闭环问题。由 GitHub Actions 每日自动同步：当前 **15 个外部仓库共 341 个已合并 PR**，另有 **20 个开放中 PR**（同步于 `2026-12-24 UTC`）。
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark-zh.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light-zh.svg" />
-  <img width="840" alt="外部开源贡献实时仪表盘（15 个仓库共 338 个，更新于 2026-12-23：lancedb 184, CodexBar 79, OpenCLI 35, claude_codex_bridge 9, Codewhale 5 等）" src="./assets/upstream-prs-light-zh.svg" />
+  <img width="840" alt="外部开源贡献实时仪表盘（15 个仓库共 341 个，更新于 2026-12-24：lancedb 184, CodexBar 82, OpenCLI 35, claude_codex_bridge 9, Codewhale 5 等）" src="./assets/upstream-prs-light-zh.svg" />
 </picture>
 
 *图表与下表由 [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml) 每日同源生成；原始数据见 [`data/profile-stats.json`](data/profile-stats.json)，逐 PR 高亮见 [`docs/upstream-contributions.md`](docs/upstream-contributions.md)。*
@@ -50,34 +50,34 @@
 
 | 仓库 | 已合并贡献重点 | Stars | 已合并 PR |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK 契约、Arrow Schema 与时间类型、混合检索、Embeddings 与 CLI SQL 分类 | 12,126 | **184** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 多模型用量与套餐解析（Doubao、MiniMax、DeepSeek、WorkBuddy、LongCat）、配额状态分类与凭据作用域隔离 | 23,881 | **79** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、OOPIF 浏览器自动化、解析器修复与适配器配置控制 | 33,742 | **35** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK 契约、Arrow Schema 与时间类型、混合检索、Embeddings 与 CLI SQL 分类 | 12,135 | **184** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 多模型用量与套餐解析（Doubao、MiniMax、DeepSeek、WorkBuddy、LongCat）、配额状态分类与凭据作用域隔离 | 23,886 | **82** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、OOPIF 浏览器自动化、解析器修复与适配器配置控制 | 33,763 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,654 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 206,998 | **4** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,313 | **5** |
+| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 208,946 | **4** |
 
 <details>
-<summary>展开查看全部 15 个外部仓库明细（共 338 个已合并 PR）</summary>
+<summary>展开查看全部 15 个外部仓库明细（共 341 个已合并 PR）</summary>
 
 | 仓库 | 已合并贡献重点 | Stars | 已合并 PR |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK 契约、Arrow Schema 与时间类型、混合检索、Embeddings 与 CLI SQL 分类 | 12,126 | **184** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 多模型用量与套餐解析（Doubao、MiniMax、DeepSeek、WorkBuddy、LongCat）、配额状态分类与凭据作用域隔离 | 23,881 | **79** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、OOPIF 浏览器自动化、解析器修复与适配器配置控制 | 33,742 | **35** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK 契约、Arrow Schema 与时间类型、混合检索、Embeddings 与 CLI SQL 分类 | 12,135 | **184** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 多模型用量与套餐解析（Doubao、MiniMax、DeepSeek、WorkBuddy、LongCat）、配额状态分类与凭据作用域隔离 | 23,886 | **82** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 平台适配器、OOPIF 浏览器自动化、解析器修复与适配器配置控制 | 33,763 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | 多后端桥接与编码修复 | 3,654 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 206,998 | **4** |
-| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,081 | **4** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 工具链与 CLI 集成修复 | 41,313 | **5** |
+| [stablyai/orca](https://github.com/stablyai/orca) | 标签栏状态图标清理、状态栏弹窗边界、插件 API 文档与 Homebrew CLI 更新 | 208,946 | **4** |
+| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI 稳定性与集成修复 | 4,079 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 工作流修复与适配器 | 63 | **4** |
-| [lance-format/lance](https://github.com/lance-format/lance) | 索引新鲜度快照驱逐性能、有界内存留存与 row-id 分片迁移追踪 | 7,475 | **3** |
-| [AGIHunt/blurt](https://github.com/AGIHunt/blurt) | FunAsrOnnx 识别器复用、中英混排悬浮层换行与 ModelScope HTTP Range 断点续传 | 568 | **3** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,903 | **2** |
-| [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,240 | **2** |
+| [lance-format/lance](https://github.com/lance-format/lance) | 索引新鲜度快照驱逐性能、有界内存留存与 row-id 分片迁移追踪 | 7,478 | **3** |
+| [AGIHunt/blurt](https://github.com/AGIHunt/blurt) | FunAsrOnnx 识别器复用、中英混排悬浮层换行与 ModelScope HTTP Range 断点续传 | 569 | **3** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider 与 CLI 修复 | 33,912 | **2** |
+| [steipete/RepoBar](https://github.com/steipete/RepoBar) | 仓库菜单栏工具修复 | 2,239 | **2** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | 备份 CLI 修复 | 249 | **2** |
-| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,270 | **1** |
+| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent 监控修复 | 1,271 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon Agent 修复 | 0 | **1** |
-| **合计（15 个外部仓库）** | **自动同步于 `2026-12-23`** | - | **338** |
+| **合计（15 个外部仓库）** | **自动同步于 `2026-12-24`** | - | **341** |
 
 </details>
 <!-- AUTO:UPSTREAM:END -->

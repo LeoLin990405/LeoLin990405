@@ -16,9 +16,9 @@
 [**Upstream PRs**](docs/upstream-contributions.md)
 
 <!-- AUTO:BADGES:START -->
-<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-338_merged-C83E2B?style=flat-square&logo=github" alt="338 merged upstream pull requests across 15 external repos"></a>
+<a href="docs/upstream-contributions.md"><img src="https://img.shields.io/badge/Upstream_PRs-341_merged-C83E2B?style=flat-square&logo=github" alt="341 merged upstream pull requests across 15 external repos"></a>
 <a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/LanceDB-184_merged-111317?style=flat-square" alt="184 merged PRs in LanceDB"></a>
-<a href="https://github.com/steipete/CodexBar/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/CodexBar-79_merged-1D4ED8?style=flat-square" alt="79 merged PRs in CodexBar"></a>
+<a href="https://github.com/steipete/CodexBar/pulls?q=is%3Apr+author%3ALeoLin990405+is%3Amerged"><img src="https://img.shields.io/badge/CodexBar-82_merged-1D4ED8?style=flat-square" alt="82 merged PRs in CodexBar"></a>
 <a href="https://github.com/LeoLin990405/memfw/releases/latest"><img src="https://img.shields.io/badge/memfw-v0.8.7-4B5563?style=flat-square" alt="memfw latest release v0.8.7"></a>
 <!-- AUTO:BADGES:END -->
 
@@ -32,14 +32,14 @@
 ## Upstream Open-Source Track Record
 
 <!-- AUTO:UPSTREAM:START -->
-Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos): focused on **SDK developer experience (DX), cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: **338 merged PRs** across **15 external repositories**, plus **23 open** (`2026-12-23 UTC`).
+Merged pull requests in **external open-source repositories** (excluding personal, employer, and coursework repos): focused on **SDK developer experience (DX), cross-language API consistency, and data-correctness boundaries** (`limit(0)`, schema contracts, silent column drops), closing product & data gaps straight inside upstream source. Auto-synced daily via GitHub Actions: **341 merged PRs** across **15 external repositories**, plus **20 open** (`2026-12-24 UTC`).
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/upstream-prs-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/upstream-prs-light.svg" />
-  <img width="840" alt="Live upstream OSS contribution ledger (338 merged across 15 repos as of 2026-12-23: lancedb 184, CodexBar 79, OpenCLI 35, claude_codex_bridge 9, Codewhale 5, ...)" src="./assets/upstream-prs-light.svg" />
+  <img width="840" alt="Live upstream OSS contribution ledger (341 merged across 15 repos as of 2026-12-24: lancedb 184, CodexBar 82, OpenCLI 35, claude_codex_bridge 9, Codewhale 5, ...)" src="./assets/upstream-prs-light.svg" />
 </picture>
 
 *Dashboard and tables below are auto-synced daily by [`.github/workflows/update-profile-stats.yml`](.github/workflows/update-profile-stats.yml); raw snapshot in [`data/profile-stats.json`](data/profile-stats.json), per-PR highlights in [`docs/upstream-contributions.md`](docs/upstream-contributions.md).*
@@ -50,34 +50,34 @@ Merged pull requests in **external open-source repositories** (excluding persona
 
 | Repository | Focus of merged contributions | Stars | Merged PRs |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK contracts, Arrow schema & temporal types, hybrid search, embeddings & CLI SQL classification | 12,126 | **184** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Multi-provider usage/plan parsing (Doubao, MiniMax, DeepSeek, WorkBuddy, LongCat), quota classification & credential isolation | 23,881 | **79** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, OOPIF browser automation, parser recovery & adapter configuration controls | 33,742 | **35** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK contracts, Arrow schema & temporal types, hybrid search, embeddings & CLI SQL classification | 12,135 | **184** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Multi-provider usage/plan parsing (Doubao, MiniMax, DeepSeek, WorkBuddy, LongCat), quota classification & credential isolation | 23,886 | **82** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, OOPIF browser automation, parser recovery & adapter configuration controls | 33,763 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,654 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 206,998 | **4** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,313 | **5** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 208,946 | **4** |
 
 <details>
-<summary>View all 15 external repositories (338 merged PRs)</summary>
+<summary>View all 15 external repositories (341 merged PRs)</summary>
 
 | Repository | Focus of merged contributions | Stars | Merged PRs |
 |---|---|---:|---:|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK contracts, Arrow schema & temporal types, hybrid search, embeddings & CLI SQL classification | 12,126 | **184** |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Multi-provider usage/plan parsing (Doubao, MiniMax, DeepSeek, WorkBuddy, LongCat), quota classification & credential isolation | 23,881 | **79** |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, OOPIF browser automation, parser recovery & adapter configuration controls | 33,742 | **35** |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Rust/Python/Node.js SDK contracts, Arrow schema & temporal types, hybrid search, embeddings & CLI SQL classification | 12,135 | **184** |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | Multi-provider usage/plan parsing (Doubao, MiniMax, DeepSeek, WorkBuddy, LongCat), quota classification & credential isolation | 23,886 | **82** |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Platform adapters, OOPIF browser automation, parser recovery & adapter configuration controls | 33,763 | **35** |
 | [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | Multi-backend bridging & encoding fixes | 3,654 | **9** |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,311 | **5** |
-| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 206,998 | **4** |
-| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,081 | **4** |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Tooling & CLI integration fixes | 41,313 | **5** |
+| [stablyai/orca](https://github.com/stablyai/orca) | Tab-bar spinner stripping, status-bar popover bounds, plugin API docs & Homebrew CLI updates | 208,946 | **4** |
+| [steipete/oracle](https://github.com/steipete/oracle) | Agent CLI stability & integration fixes | 4,079 | **4** |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | Workflow fixes & adapters | 63 | **4** |
-| [lance-format/lance](https://github.com/lance-format/lance) | Index freshness snapshot eviction, bounded retention & row-id fragment move tracing | 7,475 | **3** |
-| [AGIHunt/blurt](https://github.com/AGIHunt/blurt) | FunAsrOnnx recognizer reuse, mixed CJK/ASCII overlay wrapping & ModelScope HTTP Range resume | 568 | **3** |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,903 | **2** |
-| [steipete/RepoBar](https://github.com/steipete/RepoBar) | Repo menu-bar utility fixes | 2,240 | **2** |
+| [lance-format/lance](https://github.com/lance-format/lance) | Index freshness snapshot eviction, bounded retention & row-id fragment move tracing | 7,478 | **3** |
+| [AGIHunt/blurt](https://github.com/AGIHunt/blurt) | FunAsrOnnx recognizer reuse, mixed CJK/ASCII overlay wrapping & ModelScope HTTP Range resume | 569 | **3** |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | Provider & CLI fixes | 33,912 | **2** |
+| [steipete/RepoBar](https://github.com/steipete/RepoBar) | Repo menu-bar utility fixes | 2,239 | **2** |
 | [zilliztech/milvus-backup](https://github.com/zilliztech/milvus-backup) | Backup CLI fix | 249 | **2** |
-| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent monitoring fix | 1,270 | **1** |
+| [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | Agent monitoring fix | 1,271 | **1** |
 | [dingyaxuan118/recon-agent](https://github.com/dingyaxuan118/recon-agent) | Recon agent fix | 0 | **1** |
-| **Total (15 external repos)** | **Auto-synced `2026-12-23`** | - | **338** |
+| **Total (15 external repos)** | **Auto-synced `2026-12-24`** | - | **341** |
 
 </details>
 <!-- AUTO:UPSTREAM:END -->

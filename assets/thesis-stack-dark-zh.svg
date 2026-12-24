@@ -19,7 +19,7 @@
     <rect x="636" y="79" width="91" height="24" rx="2" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
     <text x="681.5" y="94.5" text-anchor="middle" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">OpenCLI (35)</text>
     <rect x="533" y="79" width="97" height="24" rx="2" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
-    <text x="581.5" y="94.5" text-anchor="middle" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">CodexBar (79)</text>
+    <text x="581.5" y="94.5" text-anchor="middle" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">CodexBar (82)</text>
     <rect x="430" y="79" width="97" height="24" rx="2" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
     <text x="478.5" y="94.5" text-anchor="middle" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">lancedb (184)</text>
     <rect x="28" y="128" width="784" height="50" rx="3" fill="#161B22" stroke="#30363D" stroke-width="1"/>
@@ -60,7 +60,7 @@
     <text x="594.0" y="280.5" text-anchor="middle" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Apple MLX</text>
     <line x1="0" y1="318" x2="840" y2="318" stroke="#30363D" stroke-width="1"/>
     <text x="28" y="340" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">控制不变量：人 &gt; 机制 &gt; 模型</text>
-    <text x="812" y="340" text-anchor="end" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">实时数字同步于 2026-12-23</text>
+    <text x="812" y="340" text-anchor="end" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">实时数字同步于 2026-12-24</text>
   </g>
   <rect x="0.5" y="0.5" width="839" height="355" rx="8" fill="none" stroke="#30363D" stroke-width="1"/>
 </svg>
